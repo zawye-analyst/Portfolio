@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zaw Ye — Data Analyst Portfolio</title>
+  <title>Zaw Ye — Data Analyst &amp; Business Strategist</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -96,7 +96,7 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 28px;
+      gap: 26px;
       list-style: none;
     }
 
@@ -170,7 +170,7 @@
     }
 
     .hero-role {
-      font-size: clamp(1.05rem, 2.2vw, 1.45rem);
+      font-size: clamp(1rem, 2.1vw, 1.38rem);
       font-weight: 700;
       color: #f4f6f9;
       margin-bottom: 14px;
@@ -183,10 +183,10 @@
     }
 
     .hero-tagline {
-      max-width: 560px;
-      font-size: clamp(0.98rem, 1.6vw, 1.15rem);
+      max-width: 650px;
+      font-size: clamp(0.98rem, 1.6vw, 1.12rem);
       color: #ced5df;
-      line-height: 1.6;
+      line-height: 1.65;
       margin-bottom: 42px;
     }
 
@@ -285,7 +285,7 @@
     }
 
     .section-header {
-      max-width: 680px;
+      max-width: 720px;
       margin-bottom: 36px;
     }
 
@@ -337,16 +337,20 @@
       font-size: 1.03rem;
     }
 
+    .subsection-heading {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--headline);
+      margin: 48px 0 18px;
+      letter-spacing: -0.015em;
+    }
+
     /* ===== Filter Pills & Show More ===== */
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
       margin-bottom: 34px;
-    }
-
-    .filter-bar.center {
-      justify-content: center;
     }
 
     .filter-btn {
@@ -428,22 +432,22 @@
     /* ===== About Section ===== */
     .about-grid {
       display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
+      grid-template-columns: 1.25fr 0.75fr;
       gap: 52px;
       align-items: center;
     }
 
     .about-copy p {
       color: #cfd7e2;
-      font-size: 1.04rem;
-      margin-bottom: 18px;
+      font-size: 1.01rem;
+      margin-bottom: 16px;
     }
 
     .about-sub {
       color: var(--accent);
       font-weight: 600;
-      font-size: 1.02rem;
-      margin-bottom: 20px;
+      font-size: 1.03rem;
+      margin-bottom: 18px;
     }
 
     .tags {
@@ -458,13 +462,13 @@
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid rgba(255, 255, 255, 0.12);
       color: #cfd8e3;
-      font-size: 0.75rem;
+      font-size: 0.76rem;
       font-weight: 500;
     }
 
     .tag.accent {
       background: rgba(56, 189, 248, 0.1);
-      border-color: rgba(56, 189, 248, 0.25);
+      border-color: rgba(56, 189, 248, 0.28);
       color: #bceaff;
     }
 
@@ -490,10 +494,10 @@
       display: block;
     }
 
-    /* ===== Projects Grid ===== */
+    /* ===== Projects Grid (3-column for the 3 uploaded PDFs) ===== */
     .projects-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 24px;
     }
 
@@ -501,7 +505,7 @@
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 20px;
-      padding: 26px;
+      padding: 24px;
       display: flex;
       flex-direction: column;
       transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
@@ -517,58 +521,105 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
       margin-bottom: 16px;
     }
 
     .project-cat-badge {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      padding: 5px 12px;
+      gap: 6px;
+      padding: 5px 11px;
       border-radius: 999px;
       background: var(--accent-soft);
       border: 1px solid var(--accent-border);
       color: #a9e4ff;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
       letter-spacing: 0.06em;
       text-transform: uppercase;
     }
 
     .project-date {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       color: var(--text-muted);
+      font-weight: 600;
     }
 
-    .project-thumb {
+    /* Styled PDF Cover Card inside each project card */
+    .pdf-cover {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
       width: 100%;
-      aspect-ratio: 16 / 9;
-      border-radius: 12px;
-      overflow: hidden;
-      background: #141921;
+      aspect-ratio: 16 / 10;
+      border-radius: 14px;
+      padding: 18px 20px;
       margin-bottom: 18px;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      background:
+        radial-gradient(circle at 90% 15%, rgba(56, 189, 248, 0.24), transparent 55%),
+        linear-gradient(145deg, #16202e 0%, #0f1621 100%);
+      transition: border-color 0.22s ease, transform 0.22s ease;
+    }
+
+    .pdf-cover:hover {
+      border-color: var(--accent);
+    }
+
+    .pdf-cover-top {
       display: flex;
       align-items: center;
-      justify-content: center;
+      justify-content: space-between;
     }
 
-    .project-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
+    .pdf-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(239, 68, 68, 0.16);
+      border: 1px solid rgba(248, 113, 113, 0.4);
+      color: #fecaca;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .pdf-open-icon {
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .pdf-cover-stat {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--headline);
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+
+    .pdf-cover-file {
+      font-size: 0.76rem;
+      color: #9fb0c6;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .project-card h3 {
-      font-size: 1.3rem;
+      font-size: 1.2rem;
       font-weight: 700;
       color: var(--headline);
       margin-bottom: 10px;
+      line-height: 1.3;
     }
 
     .project-summary {
-      font-size: 0.93rem;
+      font-size: 0.91rem;
       color: var(--text-muted);
       margin-bottom: 16px;
     }
@@ -586,12 +637,12 @@
     }
 
     .view-project-btn {
-      padding: 9px 18px;
+      padding: 9px 17px;
       border-radius: 999px;
       border: 1px solid var(--accent);
       background: rgba(56, 189, 248, 0.12);
       color: #e9f8ff;
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       font-weight: 600;
       cursor: pointer;
       transition: background 0.2s ease, transform 0.2s ease;
@@ -605,9 +656,9 @@
     .link-btn {
       padding: 9px 16px;
       border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.2);
       color: #dde5ef;
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       font-weight: 600;
       transition: border-color 0.2s ease, background 0.2s ease;
     }
@@ -730,7 +781,7 @@
       background: var(--accent);
     }
 
-    /* ===== Experience Section ===== */
+    /* ===== Experience & Highlights Section ===== */
     .exp-list {
       display: flex;
       flex-direction: column;
@@ -800,6 +851,39 @@
       margin-bottom: 7px;
     }
 
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+    }
+
+    .highlight-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 16px;
+      padding: 20px 22px;
+    }
+
+    .highlight-metric {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .highlight-card h4 {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--headline);
+      margin-bottom: 6px;
+    }
+
+    .highlight-card p {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
     /* Stats Strip below Experience */
     .stats-grid {
       margin-top: 46px;
@@ -817,7 +901,7 @@
     }
 
     .stat-number {
-      font-size: clamp(2rem, 3.4vw, 2.7rem);
+      font-size: clamp(1.9rem, 3.3vw, 2.55rem);
       font-weight: 800;
       color: var(--headline);
       letter-spacing: -0.03em;
@@ -831,9 +915,92 @@
       font-weight: 500;
     }
 
-    /* ===== Marquee Strip (Brands / Tools) ===== */
+    /* ===== Skills & Education Section ===== */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .skill-group-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 26px;
+    }
+
+    .skill-group-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--headline);
+      margin-bottom: 14px;
+    }
+
+    .skill-group-card .tags {
+      gap: 9px;
+    }
+
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .edu-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      padding: 22px 24px;
+    }
+
+    .edu-date {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .edu-card h4 {
+      font-size: 1.04rem;
+      color: var(--headline);
+      margin-bottom: 4px;
+    }
+
+    .edu-school {
+      font-size: 0.88rem;
+      color: #d4dce6;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .edu-detail {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .awards-row {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .award-pill {
+      padding: 8px 15px;
+      border-radius: 999px;
+      background: rgba(250, 204, 21, 0.08);
+      border: 1px solid rgba(250, 204, 21, 0.3);
+      color: #fef08a;
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    /* ===== Marquee Strip (Tools) ===== */
     .marquee-section {
-      padding: 64px 0;
+      padding: 58px 0;
       background: #0d1117;
       border-top: 1px solid rgba(255, 255, 255, 0.05);
       border-bottom: 1px solid rgba(255, 255, 255, 0.05);
@@ -843,11 +1010,11 @@
     .marquee-intro {
       text-align: center;
       padding: 0 24px;
-      margin-bottom: 30px;
+      margin-bottom: 26px;
     }
 
     .marquee-intro h3 {
-      font-size: 1.2rem;
+      font-size: 1.15rem;
       font-weight: 700;
       color: var(--headline);
       margin-bottom: 6px;
@@ -868,7 +1035,7 @@
     .marquee-track {
       display: flex;
       width: max-content;
-      animation: marquee-scroll 26s linear infinite;
+      animation: marquee-scroll 30s linear infinite;
     }
 
     .marquee-wrapper:hover .marquee-track {
@@ -883,12 +1050,12 @@
     }
 
     .marquee-item {
-      padding: 12px 26px;
+      padding: 11px 24px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid rgba(255, 255, 255, 0.1);
       color: #dfe6ef;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 700;
       letter-spacing: 0.01em;
       white-space: nowrap;
@@ -989,8 +1156,8 @@
     /* ===== Contact & Footer ===== */
     .contact-cards {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
       margin-top: 38px;
     }
 
@@ -998,7 +1165,7 @@
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 18px;
-      padding: 28px 22px;
+      padding: 26px 18px;
       text-align: center;
       transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
@@ -1010,7 +1177,7 @@
     }
 
     .contact-label {
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.12em;
@@ -1019,7 +1186,7 @@
     }
 
     .contact-value {
-      font-size: 0.98rem;
+      font-size: 0.94rem;
       font-weight: 600;
       color: var(--headline);
       word-break: break-word;
@@ -1183,11 +1350,19 @@
     }
 
     /* ===== Responsive ===== */
-    @media (max-width: 900px) {
-      .projects-grid {
-        grid-template-columns: 1fr;
+    @media (max-width: 980px) {
+      .projects-grid,
+      .skills-grid,
+      .edu-grid {
+        grid-template-columns: 1fr 1fr;
       }
 
+      .contact-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 900px) {
       .stats-grid {
         grid-template-columns: repeat(2, 1fr);
       }
@@ -1200,13 +1375,16 @@
         margin: 0 auto;
         max-width: 280px;
       }
-
-      .contact-cards {
-        grid-template-columns: 1fr;
-      }
     }
 
     @media (max-width: 760px) {
+      .projects-grid,
+      .skills-grid,
+      .edu-grid,
+      .contact-cards {
+        grid-template-columns: 1fr;
+      }
+
       .nav-toggle {
         display: block;
       }
@@ -1249,7 +1427,6 @@
   <!-- ===== TOP NAVIGATION BAR ===== -->
   <nav class="navbar">
     <div class="nav-inner">
-      <!-- EDIT: Short display name in top-left corner -->
       <a href="#top" class="nav-brand">Zaw Ye</a>
 
       <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
@@ -1258,6 +1435,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#gallery">Gallery</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -1268,27 +1446,22 @@
   <header class="hero" id="top">
     <div class="status-pill">
       <span class="status-dot"></span>
-      <!-- EDIT: Availability label -->
-      Available for opportunities
+      Birmingham, UK &middot; Willing to relocate &middot; Open to opportunities
     </div>
 
-    <!-- EDIT: Your full name -->
     <h1 class="hero-name">Zaw Ye</h1>
 
-    <!-- EDIT: Your titles -->
     <p class="hero-role">
-      Data Analyst <span class="divider">|</span> BI &amp; Reporting Specialist
+      Data Analyst <span class="divider">|</span> Business Strategist <span class="divider">|</span> MSc Business Analytics
     </p>
 
-    <!-- EDIT: 2-line tagline -->
     <p class="hero-tagline">
-      Turning messy operational data into clear decisions.<br />
-      Building insights that drive business impact.
+      MBA-qualified strategist and data analyst with 9 years of experience across telecom, banking, and advertising—turning complex datasets into double-digit growth and multi-million-dollar revenue gains.
     </p>
 
     <div class="hero-actions">
-      <!-- Upload resume.pdf inside files/ -->
-      <a href="files/resume.pdf" target="_blank" rel="noopener" class="btn btn-primary">Resume</a>
+      <!-- Upload your CV renamed as files/resume.pdf -->
+      <a href="files/resume.pdf" target="_blank" rel="noopener" class="btn btn-primary">Resume (PDF)</a>
       <a href="#projects" class="btn btn-accent-outline">Explore my work &rsaquo;</a>
       <a href="#contact" class="btn btn-ghost">Get in touch</a>
     </div>
@@ -1299,44 +1472,47 @@
     </a>
   </header>
 
-  <!-- ===== ABOUT SECTION ===== -->
+  <!-- ===== ABOUT SECTION (Personal Summary from CV) ===== -->
   <section class="content-section" id="about">
     <div class="container">
       <div class="about-grid">
         <div class="about-copy">
-          <!-- EDIT: Top credential badge -->
-          <span class="section-pill-badge">Data Analytics &amp; Business Intelligence</span>
+          <span class="section-pill-badge">MSc Business Analytics &middot; MBA &middot; IOA Member</span>
 
           <h2 class="section-title">
-            More than just dashboards.<br />
-            <span class="muted">It's decision clarity.</span>
+            Strategy backed by data.<br />
+            <span class="muted">Impact built to measure.</span>
           </h2>
 
-          <!-- EDIT: Short highlight line -->
-          <p class="about-sub">[X+] years turning raw business data into measurable results.</p>
+          <p class="about-sub">Nine years turning structured and unstructured data into commercial and retention growth.</p>
 
-          <!-- EDIT: Your real bio -->
           <p>
-            I am a Data Analyst with experience across <strong>[your industries, e.g., retail, finance, operations]</strong>,
-            specializing in SQL data modeling, interactive Power BI and Tableau dashboards, and Excel reporting automation.
-            I partner directly with business teams to replace slow manual reporting with fast, trustworthy insights.
+            I am an MBA-qualified business strategist and data analyst with nine years of experience across
+            <strong>telecom, banking, and advertising</strong>. Having recently completed my
+            <strong>MSc in Business Analytics at Aston University</strong> (Merit, 69%, with Distinctions in five modules),
+            I pair a commercial strategy background with statistical analysis, predictive modelling, scenario planning,
+            ROI projection, root-cause analysis, machine learning, data mining, and visualisation.
+          </p>
+
+          <p>
+            Across acquisition, retention, and product strategy roles, I have delivered high-impact outcomes—achieving
+            double-digit YOY growth and multi-million-dollar incremental revenue gains through rigorous data analysis and
+            clear stakeholder storytelling.
           </p>
 
           <div class="tags">
-            <span class="tag accent">SQL</span>
-            <span class="tag accent">Power BI / DAX</span>
-            <span class="tag accent">Excel / Power Query</span>
-            <span class="tag accent">Tableau</span>
-            <span class="tag accent">Python (pandas)</span>
-            <span class="tag accent">KPI Design</span>
+            <span class="tag accent">Member, Institute of Analytics (IOA)</span>
+            <span class="tag accent">English &mdash; Fluent</span>
+            <span class="tag accent">Burmese &mdash; Native</span>
+            <span class="tag accent">Birmingham, UK (Willing to relocate)</span>
           </div>
         </div>
 
         <div class="profile-frame">
-          <!-- Upload profile-photo.jpg inside images/ -->
+          <!-- Upload your headshot to images/profile-photo.jpg -->
           <img
             src="images/profile-photo.jpg"
-            alt="Profile portrait"
+            alt="Zaw Ye portrait"
             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
           />
           <div class="img-fallback">
@@ -1348,15 +1524,15 @@
     </div>
   </section>
 
-  <!-- ===== PROJECTS SECTION ===== -->
+  <!-- ===== PROJECTS SECTION (Linked to your 3 uploaded PDFs in Projects/) ===== -->
   <section class="content-section alt-bg" id="projects">
     <div class="container">
       <div class="section-header">
-        <span class="section-eyebrow">Proven Impact</span>
+        <span class="section-eyebrow">Work Samples &amp; Reports</span>
         <h2 class="section-title">
-          Where analysis meets <span class="muted">precision.</span>
+          Where analysis meets <span class="muted">commercial precision.</span>
         </h2>
-        <p class="section-lead">Real business problems. Portfolio-safe datasets. Clear, actionable outcomes.</p>
+        <p class="section-lead">Downloadable PDF work samples covering churn segmentation, Power BI dashboards, and revenue growth.</p>
       </div>
 
       <!-- Filter Pills -->
@@ -1364,229 +1540,172 @@
         <button class="filter-btn active" data-filter="all">All</button>
         <button class="filter-btn" data-filter="powerbi">Power BI</button>
         <button class="filter-btn" data-filter="sql">SQL</button>
-        <button class="filter-btn" data-filter="excel">Excel</button>
-        <button class="filter-btn" data-filter="python">Python</button>
+        <button class="filter-btn" data-filter="churn">Churn &amp; CRM</button>
+        <button class="filter-btn" data-filter="revenue">Revenue Growth</button>
       </div>
 
       <!-- Projects Grid -->
       <div class="projects-grid" id="projectsGrid">
 
-        <!-- EDIT: Project 1 -->
+        <!-- PDF Project 1: CHURN analysis & Segmentation Work Sample.pdf -->
         <article
           class="project-card"
-          data-category="powerbi sql"
-          data-problem="Monthly customer churn spiked across mid-tier accounts, but leadership lacked a single view showing which segments were leaving first."
-          data-approach="Cleaned and joined account, billing, and ticket history in SQL, built a star schema in Power BI, and created DAX cohort and retention measures."
-          data-outcome="Identified 3 core customer segments accounting for the majority of preventable churn and built a refreshable monthly retention tracker."
-          data-pdf="files/churn-case-study.pdf"
-          data-pbix="files/churn-dashboard.pbix"
-          data-github="https://github.com/zawyechris-007"
+          data-category="churn sql powerbi"
+          data-problem="High-value customer bases risk silent attrition when retention teams lack clear churn diagnostics and behavioural segmentation."
+          data-approach="Work sample PDF presenting churn analysis and customer segmentation—aligned with cohort, CRM, and SQL/BI modelling approaches."
+          data-outcome="Supports targeted retention campaigns and sharper CRM prioritisation. Open the full PDF below to inspect the methodology and visuals."
+          data-pdf="Projects/CHURN%20analysis%20%26%20Segmentation%20Work%20Sample.pdf"
+          data-github="https://github.com/zawyechris-007/Testing/tree/main/Projects"
         >
           <div class="project-top">
-            <span class="project-cat-badge">&#128202; Power BI &middot; SQL</span>
-            <span class="project-date">2026</span>
+            <span class="project-cat-badge">Churn &amp; Segmentation</span>
+            <span class="project-date">PDF Sample</span>
           </div>
-          <div class="project-thumb">
-            <img
-              src="images/churn-dashboard.png"
-              alt="Customer Churn Analysis Dashboard"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-            />
-            <div class="img-fallback">
-              <span>Upload dashboard screenshot</span>
-              <code>images/churn-dashboard.png</code>
-            </div>
-          </div>
-          <h3>Customer Churn Analysis</h3>
-          <p class="project-summary">
-            Interactive Power BI dashboard pinpointing high-risk segments, tenure trends, and key retention drivers across customer cohorts.
-          </p>
-          <div class="tags">
-            <span class="tag">Power BI</span>
-            <span class="tag">DAX</span>
-            <span class="tag">PostgreSQL</span>
-            <span class="tag">Star Schema</span>
-            <span class="tag">KPI Design</span>
-          </div>
-          <div class="project-actions">
-            <button class="view-project-btn" type="button">View Project</button>
-            <a href="files/churn-case-study.pdf" target="_blank" rel="noopener" class="link-btn">PDF Report</a>
-          </div>
-        </article>
 
-        <!-- EDIT: Project 2 -->
-        <article
-          class="project-card"
-          data-category="excel powerbi"
-          data-problem="Regional sales managers spent hours every month manually copying and reconciling separate Excel trackers before leadership reviews."
-          data-approach="Built an automated Power Query ingestion pipeline with validation checks, Pivot Table summaries, and executive variance KPIs."
-          data-outcome="Turned a slow multi-spreadsheet close into a one-click refreshable report covering revenue, margin, and target variance."
-          data-pdf="files/sales-report.pdf"
-          data-pbix=""
-          data-github="https://github.com/zawyechris-007"
-        >
-          <div class="project-top">
-            <span class="project-cat-badge">&#128200; Excel Automation</span>
-            <span class="project-date">2026</span>
-          </div>
-          <div class="project-thumb">
-            <img
-              src="images/sales-dashboard.png"
-              alt="Automated Monthly Sales Dashboard"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-            />
-            <div class="img-fallback">
-              <span>Upload dashboard screenshot</span>
-              <code>images/sales-dashboard.png</code>
+          <a
+            href="Projects/CHURN%20analysis%20%26%20Segmentation%20Work%20Sample.pdf"
+            target="_blank"
+            rel="noopener"
+            class="pdf-cover"
+            aria-label="Open CHURN analysis and Segmentation Work Sample PDF"
+          >
+            <div class="pdf-cover-top">
+              <span class="pdf-chip">PDF Report</span>
+              <span class="pdf-open-icon">Open &#8599;</span>
             </div>
-          </div>
-          <h3>Automated Monthly Sales Tracker</h3>
-          <p class="project-summary">
-            Consolidates regional spreadsheets with Power Query transformations to track revenue, gross margin, and monthly targets automatically.
-          </p>
-          <div class="tags">
-            <span class="tag">Excel</span>
-            <span class="tag">Power Query</span>
-            <span class="tag">Pivot Tables</span>
-            <span class="tag">XLOOKUP</span>
-          </div>
-          <div class="project-actions">
-            <button class="view-project-btn" type="button">View Project</button>
-            <a href="files/sales-report.pdf" target="_blank" rel="noopener" class="link-btn">PDF Export</a>
-          </div>
-        </article>
+            <div class="pdf-cover-stat">Churn &amp; CRM Segmentation</div>
+            <div class="pdf-cover-file">CHURN analysis &amp; Segmentation Work Sample.pdf</div>
+          </a>
 
-        <!-- EDIT: Project 3 -->
-        <article
-          class="project-card"
-          data-category="sql"
-          data-problem="Marketing teams needed to know which acquisition channels generated repeat buyers instead of one-time discount shoppers."
-          data-approach="Used SQL CTEs, window functions, and monthly cohort tables to compare 30/60/90-day retention and customer lifetime value."
-          data-outcome="Delivered a concise SQL case study and slide deck highlighting the channels with the strongest 90-day repeat purchase rate."
-          data-pdf="files/sql-case-study.pdf"
-          data-pbix=""
-          data-github="https://github.com/zawyechris-007"
-        >
-          <div class="project-top">
-            <span class="project-cat-badge">&#128451; SQL Case Study</span>
-            <span class="project-date">2025</span>
-          </div>
-          <div class="project-thumb">
-            <img
-              src="images/sql-report-cover.png"
-              alt="E-Commerce SQL Cohort Analysis"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-            />
-            <div class="img-fallback">
-              <span>Upload report cover image</span>
-              <code>images/sql-report-cover.png</code>
-            </div>
-          </div>
-          <h3>E-Commerce Cohort &amp; Revenue Study</h3>
+          <h3>CHURN Analysis &amp; Segmentation</h3>
           <p class="project-summary">
-            Deep-dive SQL analysis evaluating repeat purchase behavior, acquisition channel payback, and customer lifetime value cohorts.
+            Analytical work sample examining customer churn patterns and actionable segmentation to guide targeted retention initiatives.
           </p>
           <div class="tags">
+            <span class="tag">Churn Analysis</span>
+            <span class="tag">Segmentation</span>
+            <span class="tag">CRM</span>
             <span class="tag">SQL</span>
-            <span class="tag">CTEs</span>
-            <span class="tag">Window Functions</span>
-            <span class="tag">Cohort Analysis</span>
           </div>
           <div class="project-actions">
-            <button class="view-project-btn" type="button">View Project</button>
-            <a href="files/sql-case-study.pdf" target="_blank" rel="noopener" class="link-btn">PDF Slides</a>
+            <button class="view-project-btn" type="button">View Details</button>
+            <a
+              href="Projects/CHURN%20analysis%20%26%20Segmentation%20Work%20Sample.pdf"
+              target="_blank"
+              rel="noopener"
+              class="link-btn"
+            >
+              Open PDF
+            </a>
           </div>
         </article>
 
-        <!-- EDIT: Project 4 -->
+        <!-- PDF Project 2: Power BI Dashboard Sample.pdf -->
         <article
           class="project-card"
-          data-category="python"
-          data-problem="High variance in weekly demand led to frequent stockouts on core SKUs while slower items tied up warehouse capacity."
-          data-approach="Cleaned historical order logs in Python (pandas), tested seasonality and trend patterns, and visualized reorder signals with matplotlib/seaborn."
-          data-outcome="Produced an easy-to-scan inventory risk summary flagging top overstock and stockout categories ahead of peak periods."
-          data-pdf="files/inventory-study.pdf"
-          data-pbix=""
-          data-github="https://github.com/zawyechris-007"
+          data-category="powerbi"
+          data-problem="Business stakeholders need intuitive, decision-ready dashboards rather than static spreadsheets to monitor KPIs and performance trends."
+          data-approach="Work sample PDF demonstrating Power BI dashboard layout, DAX KPI tracking, and visual storytelling for management reporting."
+          data-outcome="Delivers a clear executive view of key business metrics. Open the full PDF below to view the dashboard sample pages."
+          data-pdf="Projects/Power%20BI%20Dashboard%20Sample.pdf"
+          data-github="https://github.com/zawyechris-007/Testing/tree/main/Projects"
         >
           <div class="project-top">
-            <span class="project-cat-badge">&#128013; Python EDA</span>
-            <span class="project-date">2025</span>
+            <span class="project-cat-badge">Power BI &middot; Reporting</span>
+            <span class="project-date">PDF Sample</span>
           </div>
-          <div class="project-thumb">
-            <img
-              src="images/inventory-analysis.png"
-              alt="Inventory Demand Analysis"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-            />
-            <div class="img-fallback">
-              <span>Upload chart preview</span>
-              <code>images/inventory-analysis.png</code>
-            </div>
-          </div>
-          <h3>Inventory &amp; Demand Analysis</h3>
-          <p class="project-summary">
-            Exploratory Python analysis uncovering seasonal demand swings, slow-moving SKUs, and practical safety-stock reorder thresholds.
-          </p>
-          <div class="tags">
-            <span class="tag">Python</span>
-            <span class="tag">pandas</span>
-            <span class="tag">matplotlib</span>
-            <span class="tag">Jupyter</span>
-          </div>
-          <div class="project-actions">
-            <button class="view-project-btn" type="button">View Project</button>
-            <a href="files/inventory-study.pdf" target="_blank" rel="noopener" class="link-btn">PDF Summary</a>
-          </div>
-        </article>
 
-        <!-- EDIT: Project 5 (Revealed via Show More) -->
-        <article
-          class="project-card"
-          data-extra="true"
-          data-category="powerbi excel"
-          data-problem="Finance reviewers spent meetings flipping through dense P&L tables instead of quickly spotting regional cost variances."
-          data-approach="Modeled budget vs. actual figures in Power BI with dynamic variance tooltips, drill-through by cost center, and PDF board packs."
-          data-outcome="Gave executives an interactive variance dashboard cutting meeting prep and ad-hoc follow-up questions."
-          data-pdf="files/finance-report.pdf"
-          data-pbix="files/finance-dashboard.pbix"
-          data-github="https://github.com/zawyechris-007"
-        >
-          <div class="project-top">
-            <span class="project-cat-badge">&#128176; Power BI &middot; Finance</span>
-            <span class="project-date">2024</span>
-          </div>
-          <div class="project-thumb">
-            <img
-              src="images/finance-dashboard.png"
-              alt="Executive Finance Variance Dashboard"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-            />
-            <div class="img-fallback">
-              <span>Upload dashboard screenshot</span>
-              <code>images/finance-dashboard.png</code>
+          <a
+            href="Projects/Power%20BI%20Dashboard%20Sample.pdf"
+            target="_blank"
+            rel="noopener"
+            class="pdf-cover"
+            aria-label="Open Power BI Dashboard Sample PDF"
+          >
+            <div class="pdf-cover-top">
+              <span class="pdf-chip">PDF Report</span>
+              <span class="pdf-open-icon">Open &#8599;</span>
             </div>
-          </div>
-          <h3>Executive Finance Variance Dashboard</h3>
+            <div class="pdf-cover-stat">Executive Power BI Dashboards</div>
+            <div class="pdf-cover-file">Power BI Dashboard Sample.pdf</div>
+          </a>
+
+          <h3>Power BI Dashboard Sample</h3>
           <p class="project-summary">
-            Budget vs. actual performance tracker with department drill-downs, margin bridges, and automated variance flags.
+            Portfolio export showcasing interactive Power BI dashboard design, structured KPI hierarchies, and executive reporting clarity.
           </p>
           <div class="tags">
             <span class="tag">Power BI</span>
-            <span class="tag">Excel</span>
             <span class="tag">DAX</span>
-            <span class="tag">FP&amp;A</span>
+            <span class="tag">KPI Design</span>
+            <span class="tag">Visualisation</span>
           </div>
           <div class="project-actions">
-            <button class="view-project-btn" type="button">View Project</button>
-            <a href="files/finance-report.pdf" target="_blank" rel="noopener" class="link-btn">PDF Export</a>
+            <button class="view-project-btn" type="button">View Details</button>
+            <a
+              href="Projects/Power%20BI%20Dashboard%20Sample.pdf"
+              target="_blank"
+              rel="noopener"
+              class="link-btn"
+            >
+              Open PDF
+            </a>
           </div>
         </article>
 
-      </div>
+        <!-- PDF Project 3: Revenue Growth Work Sample - Zaw Ye.pdf -->
+        <article
+          class="project-card"
+          data-category="revenue sql"
+          data-problem="Driving sustainable top-line growth requires sizing product opportunities, evaluating channel economics, and prioritising high-ROI initiatives."
+          data-approach="Work sample PDF detailing commercial analysis, opportunity sizing, and data-driven recommendations to accelerate revenue growth."
+          data-outcome="Provides structured analytical insights supporting growth planning and ROI decisions. Open the PDF below to review the full sample."
+          data-pdf="Projects/Revenue%20Growth%20Work%20Sample%20-%20Zaw%20Ye.pdf"
+          data-github="https://github.com/zawyechris-007/Testing/tree/main/Projects"
+        >
+          <div class="project-top">
+            <span class="project-cat-badge">Revenue Growth &middot; Strategy</span>
+            <span class="project-date">PDF Sample</span>
+          </div>
 
-      <div class="show-more-wrap">
-        <button class="show-more-btn" type="button" data-toggle-group="projects">Show More &darr;</button>
+          <a
+            href="Projects/Revenue%20Growth%20Work%20Sample%20-%20Zaw%20Ye.pdf"
+            target="_blank"
+            rel="noopener"
+            class="pdf-cover"
+            aria-label="Open Revenue Growth Work Sample PDF"
+          >
+            <div class="pdf-cover-top">
+              <span class="pdf-chip">PDF Report</span>
+              <span class="pdf-open-icon">Open &#8599;</span>
+            </div>
+            <div class="pdf-cover-stat">Revenue Growth Analysis</div>
+            <div class="pdf-cover-file">Revenue Growth Work Sample - Zaw Ye.pdf</div>
+          </a>
+
+          <h3>Revenue Growth Work Sample</h3>
+          <p class="project-summary">
+            Commercial strategy and analytics work sample focusing on revenue drivers, opportunity sizing, and data-backed growth plans.
+          </p>
+          <div class="tags">
+            <span class="tag">Revenue Growth</span>
+            <span class="tag">ROI Projection</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Strategy</span>
+          </div>
+          <div class="project-actions">
+            <button class="view-project-btn" type="button">View Details</button>
+            <a
+              href="Projects/Revenue%20Growth%20Work%20Sample%20-%20Zaw%20Ye.pdf"
+              target="_blank"
+              rel="noopener"
+              class="link-btn"
+            >
+              Open PDF
+            </a>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
@@ -1605,7 +1724,7 @@
         <!-- EDIT: Replace with real quotes from managers, colleagues, or stakeholders -->
         <div class="testimonial-slide active">
           <p class="testimonial-text">
-            [Add a quote from a manager or teammate about how your dashboards, SQL reporting, or attention to detail helped their team make faster, better decisions.]
+            [Add a quote from a manager or teammate about how your dashboards, SQL reporting, or strategic recommendations helped drive measurable revenue or retention outcomes.]
           </p>
           <div class="testimonial-author">
             <div class="author-initials">JD</div>
@@ -1618,7 +1737,7 @@
 
         <div class="testimonial-slide">
           <p class="testimonial-text">
-            [Add a second quote—for example from a stakeholder who relied on your automated monthly reports or project presentation.]
+            [Add a second quote—for example from a stakeholder who relied on your automated reports or project presentations.]
           </p>
           <div class="testimonial-author">
             <div class="author-initials">AM</div>
@@ -1641,100 +1760,172 @@
     </div>
   </section>
 
-  <!-- ===== EXPERIENCE SECTION ===== -->
+  <!-- ===== EXPERIENCE & KEY HIGHLIGHTS SECTION (from CV) ===== -->
   <section class="content-section alt-bg" id="experience">
     <div class="container">
       <div class="section-header">
         <span class="section-eyebrow">Professional Journey</span>
         <h2 class="section-title">
           Experience. Impact.<br />
-          <span class="muted">Continuous growth.</span>
+          <span class="muted">Measurable results.</span>
         </h2>
-        <p class="section-lead">Roles, analytics deliverables, leadership, and community contributions.</p>
+        <p class="section-lead">Nine years across telecom, digital banking, advertising, and retail customer service.</p>
       </div>
 
       <div class="filter-bar" data-filter-group="experience">
         <button class="filter-btn active" data-filter="all">All Experiences</button>
-        <button class="filter-btn" data-filter="work">Work Experience</button>
-        <button class="filter-btn" data-filter="leadership">Leadership</button>
-        <button class="filter-btn" data-filter="volunteering">Community</button>
+        <button class="filter-btn" data-filter="analytics">Analytics &amp; Strategy</button>
+        <button class="filter-btn" data-filter="marketing">Marketing &amp; Campaigns</button>
+        <button class="filter-btn" data-filter="other">Other Experience</button>
       </div>
 
       <div class="exp-list" id="experienceGrid">
 
-        <!-- EDIT: Experience 1 -->
-        <article class="exp-card" data-category="work">
+        <!-- Role 1: ATOM -->
+        <article class="exp-card" data-category="analytics">
           <div class="exp-header">
-            <span class="exp-badge">Full-Time</span>
-            <span class="exp-date">2023 &ndash; Present</span>
+            <span class="exp-badge">Analytics &amp; Strategy</span>
+            <span class="exp-date">Mar 2023 &ndash; Dec 2024</span>
           </div>
-          <h3>Data Analyst</h3>
-          <div class="exp-org">[Company Name]</div>
+          <h3>Manager, Growth Marketing Analytics</h3>
+          <div class="exp-org">ATOM (Formerly Telenor Myanmar)</div>
           <ul>
-            <li>Designed and maintained automated Power BI dashboards monitoring sales, margins, and operational KPIs.</li>
-            <li>Authored clean, reusable SQL queries across multi-table reporting databases for weekly executive reviews.</li>
-            <li>Cut manual spreadsheet prep time by migrating recurring packs into refreshable Power Query workflows.</li>
+            <li>Extracted and analysed complex datasets using SQL for product deep dives, multi-channel analysis, and CLTV analysis to inform growth marketing plans and sales strategies (<strong>+16% and +20% YOY core product revenue growth</strong> in 2023 and 2024).</li>
+            <li>Provided insights to the CVM team through revenue &amp; CRM analysis and AI business tools, recommending product strategies that <strong>reduced churn rate by 10%</strong> in 2024.</li>
+            <li>Analysed website and mobile app performance using CleverTap &amp; GA4—monitoring end-to-end customer journeys, funnels, and drop-offs to optimise marketing campaigns.</li>
+            <li>Partnered with the BI team to generate automated daily/weekly reports and campaign dashboards using Power BI &amp; Excel to monitor subscriptions and sales revenue trends.</li>
+            <li>Collaborated with Sales, Product, and BI stakeholders to inspect sales pipelines, track pipeline health, and measure sales and marketing campaign impact.</li>
           </ul>
           <div class="tags">
             <span class="tag">SQL</span>
             <span class="tag">Power BI</span>
-            <span class="tag">DAX</span>
-            <span class="tag">Stakeholder Reporting</span>
-          </div>
-        </article>
-
-        <!-- EDIT: Experience 2 -->
-        <article class="exp-card" data-category="work">
-          <div class="exp-header">
-            <span class="exp-badge">Full-Time</span>
-            <span class="exp-date">2021 &ndash; 2023</span>
-          </div>
-          <h3>Junior Data &amp; Reporting Analyst</h3>
-          <div class="exp-org">[Previous Company]</div>
-          <ul>
-            <li>Cleaned, audited, and reconciled monthly operational datasets across Excel and BI reporting tools.</li>
-            <li>Partnered with department leads to standardize KPI definitions and deliver concise variance commentary.</li>
-          </ul>
-          <div class="tags">
             <span class="tag">Excel</span>
-            <span class="tag">Power Query</span>
-            <span class="tag">Data Quality</span>
+            <span class="tag">CleverTap</span>
+            <span class="tag">GA4</span>
+            <span class="tag">CLTV &amp; CRM</span>
           </div>
         </article>
 
-        <!-- EDIT: Experience 3 -->
-        <article class="exp-card" data-category="leadership">
+        <!-- Role 2: Myanma Apex Bank -->
+        <article class="exp-card" data-category="analytics">
           <div class="exp-header">
-            <span class="exp-badge">Leadership</span>
-            <span class="exp-date">[Year]</span>
+            <span class="exp-badge">Digital Banking</span>
+            <span class="exp-date">Sep 2022 &ndash; Mar 2023</span>
           </div>
-          <h3>Analytics Mentor / Project Lead</h3>
-          <div class="exp-org">[Team / Organization]</div>
+          <h3>Assistant Vice President, Digital Banking Dept.</h3>
+          <div class="exp-org">Myanma Apex Bank</div>
           <ul>
-            <li>Onboarded new analysts on dashboard standards, SQL conventions, and data validation checklists.</li>
-            <li>Led cross-functional reporting reviews translating raw metrics into clear action plans.</li>
+            <li>Collaborated with data engineering teams to validate data, execute ETL pipelines, and run exploratory analysis ensuring reliable user behaviour insights.</li>
+            <li>Designed commercial Power BI dashboards and reporting packs delivering actionable recommendations to C-level executives.</li>
+            <li>Conducted sensitivity analysis and scenario planning for cost and P&amp;L evaluations to guide data-driven commercial strategies.</li>
           </ul>
           <div class="tags">
-            <span class="tag">Mentoring</span>
-            <span class="tag">Data Storytelling</span>
-            <span class="tag">Documentation</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">ETL Pipelines</span>
+            <span class="tag">Scenario Planning</span>
+            <span class="tag">P&amp;L Analysis</span>
+            <span class="tag">Executive Reporting</span>
           </div>
         </article>
 
-        <!-- EDIT: Experience 4 (Revealed via Show More) -->
-        <article class="exp-card" data-extra="true" data-category="volunteering">
+        <!-- Role 3: Mytel Supervisor -->
+        <article class="exp-card" data-category="analytics">
           <div class="exp-header">
-            <span class="exp-badge">Community</span>
-            <span class="exp-date">[Year]</span>
+            <span class="exp-badge">Strategy &amp; ML</span>
+            <span class="exp-date">Jun 2021 &ndash; Sep 2022</span>
           </div>
-          <h3>Volunteer / Community Contributor</h3>
-          <div class="exp-org">[Organization or Study Group]</div>
+          <h3>Supervisor, Business Strategy Analyst</h3>
+          <div class="exp-org">Viettel Global, Mytel</div>
           <ul>
-            <li>Supported data literacy workshops, open dataset challenges, or local community events.</li>
+            <li>Supported leadership with ML models, statistical techniques, and hypothesis testing to evaluate sales and product performance for GTM plans (<strong>+16% YOY overall revenue growth</strong> in H1 2022).</li>
+            <li>Extracted and analysed CRM and channel-wise user data using SQL, Excel, and Power BI to build targeted offer segments (<strong>+18% YOY mobile revenue growth</strong> in H1 2022).</li>
+            <li>Partnered with regional sales managers on metrics, targets, and territory/coverage optimisation to accelerate market penetration.</li>
+            <li>Measured A/B testing results to optimise user experience, product performance, and CRM campaigns.</li>
           </ul>
           <div class="tags">
-            <span class="tag">Community</span>
-            <span class="tag">Collaboration</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">A/B Testing</span>
+            <span class="tag">Hypothesis Testing</span>
+          </div>
+        </article>
+
+        <!-- Role 4: Mytel Marketing & Planning Officer (Show More) -->
+        <article class="exp-card" data-extra="true" data-category="marketing">
+          <div class="exp-header">
+            <span class="exp-badge">Marketing &amp; Planning</span>
+            <span class="exp-date">Sep 2018 &ndash; May 2021</span>
+          </div>
+          <h3>Marketing &amp; Planning Officer</h3>
+          <div class="exp-org">Viettel Global, Mytel</div>
+          <ul>
+            <li>Executed and analysed gamification campaigns, generating <strong>$6.7M incremental app revenue</strong> in 2021.</li>
+            <li>Initiated branch-wise Social-Media Live Sales during COVID-19 lockdowns, preventing <strong>$180K/month</strong> in potential revenue loss (2020).</li>
+            <li>Conducted telecom market intelligence research and competitive benchmarking to uncover growth trends for market penetration.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Gamification</span>
+            <span class="tag">Market Intelligence</span>
+            <span class="tag">Campaign Analytics</span>
+            <span class="tag">Revenue Growth</span>
+          </div>
+        </article>
+
+        <!-- Role 5: SAIL Marketing (Show More) -->
+        <article class="exp-card" data-extra="true" data-category="marketing">
+          <div class="exp-header">
+            <span class="exp-badge">Advertising</span>
+            <span class="exp-date">Sep 2016 &ndash; Aug 2018</span>
+          </div>
+          <h3>Media Account Executive</h3>
+          <div class="exp-org">SAIL Marketing &amp; Communications, Myanmar</div>
+          <ul>
+            <li>Led execution of high-impact marketing campaigns for major clients including Ooredoo and Pepsi to strengthen brand visibility.</li>
+            <li>Leveraged Google Analytics to analyse channel-wise impact of digital marketing campaigns.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Google Analytics</span>
+            <span class="tag">Media Campaigns</span>
+            <span class="tag">Client Delivery</span>
+          </div>
+        </article>
+
+        <!-- Role 6: Success Property Consultant (Show More) -->
+        <article class="exp-card" data-extra="true" data-category="marketing">
+          <div class="exp-header">
+            <span class="exp-badge">Digital Marketing</span>
+            <span class="exp-date">Dec 2015 &ndash; Sep 2016</span>
+          </div>
+          <h3>Marketing Executive</h3>
+          <div class="exp-org">Success Property Consultant Co., LTD, Myanmar</div>
+          <ul>
+            <li>Implemented programmatic campaigns and digital ads across Google Ads and omnichannel media.</li>
+            <li>Executed 6 sales events and 30+ roadshows to collect customer data and boost sales revenue.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Google Ads</span>
+            <span class="tag">Programmatic Ads</span>
+            <span class="tag">Event Marketing</span>
+          </div>
+        </article>
+
+        <!-- Role 7: Primark UK (Show More) -->
+        <article class="exp-card" data-extra="true" data-category="other">
+          <div class="exp-header">
+            <span class="exp-badge">Other Work Experience</span>
+            <span class="exp-date">May 2025 &ndash; Present</span>
+          </div>
+          <h3>Retail Assistant</h3>
+          <div class="exp-org">Primark UK</div>
+          <ul>
+            <li>Deliver customer service across product selection, sizing, and returns.</li>
+            <li>Maintain an organised, visually appealing shop floor including fitting rooms and stockroom.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Customer Service</span>
+            <span class="tag">UK Experience</span>
+            <span class="tag">Retail Operations</span>
           </div>
         </article>
 
@@ -1744,132 +1935,224 @@
         <button class="show-more-btn" type="button" data-toggle-group="experience">Show More &darr;</button>
       </div>
 
-      <!-- EDIT: Highlight Stats Strip -->
+      <!-- Key Analytical Project Highlights from CV -->
+      <h3 class="subsection-heading">Key Analytical Highlights</h3>
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <div class="highlight-metric">+14% YOY</div>
+          <h4>Data Monetisation Project (ATOM)</h4>
+          <p>Analysed data grids &amp; user profiles to recommend personalised product segments, achieving +14% YOY data revenue growth in 2024.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-metric">$5.6M</div>
+          <h4>Gamification Project (ATOM)</h4>
+          <p>Built the business case using scenario analysis and revenue modelling, driving $5.6M in incremental campaign revenue vs. the prior campaign.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-metric">+23% YOY</div>
+          <h4>CRM &amp; Retention Analysis (ATOM)</h4>
+          <p>Led cohort and churn analysis to refine CRM segmentation, increasing active high-ARPU data user retention by +23% YOY in 2024.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-metric">+28% DAU</div>
+          <h4>MAB E-Wallet App Revamp</h4>
+          <p>Optimised in-app customer journeys in the new MAB wallet app, lifting in-app conversion +11% YOY and DAU +28% YOY in Q1 2023.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-metric">MMK 47B</div>
+          <h4>FMC Product Development (Mytel)</h4>
+          <p>Used SQL &amp; ML on product trends and churn patterns to launch an industry-first fixed-mobile convergence offer—Mytel's best-selling product in H2 2021.</p>
+        </div>
+      </div>
+
+      <!-- Stats Strip from CV -->
       <div class="stats-grid">
         <div class="stat-card">
-          <div class="stat-number">3+</div>
+          <div class="stat-number">9+</div>
           <div class="stat-label">Years Experience</div>
         </div>
         <div class="stat-card">
-          <div class="stat-number">15+</div>
-          <div class="stat-label">Dashboards Delivered</div>
+          <div class="stat-number">+23%</div>
+          <div class="stat-label">High-ARPU Retention (2024)</div>
         </div>
         <div class="stat-card">
-          <div class="stat-number">5+</div>
-          <div class="stat-label">Portfolio Projects</div>
+          <div class="stat-number">$6.7M</div>
+          <div class="stat-label">2021 Gamification Revenue</div>
         </div>
         <div class="stat-card">
           <div class="stat-number">3</div>
-          <div class="stat-label">Certifications</div>
+          <div class="stat-label">Innovation &amp; Employee Awards</div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ===== SKILLS & EDUCATION SECTION (from CV) ===== -->
+  <section class="content-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Capabilities &amp; Credentials</span>
+        <h2 class="section-title">
+          Technical stack.<br />
+          <span class="muted">Academic foundation.</span>
+        </h2>
+        <p class="section-lead">Tools, analytics methods, qualifications, and recognitions from my CV.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group-card">
+          <h3>Proficient In</h3>
+          <div class="tags">
+            <span class="tag accent">Excel (VBA, Pivot Tables, Array Functions)</span>
+            <span class="tag accent">SQL</span>
+            <span class="tag accent">Python</span>
+            <span class="tag accent">Power BI (DAX)</span>
+            <span class="tag accent">Power Query</span>
+            <span class="tag accent">Machine Learning</span>
+            <span class="tag accent">Tableau</span>
+            <span class="tag accent">SPSS</span>
+            <span class="tag accent">SAS</span>
+            <span class="tag accent">Google Analytics (GA4)</span>
+            <span class="tag accent">Google Ads</span>
+          </div>
+        </div>
+
+        <div class="skill-group-card">
+          <h3>Familiar With (Cloud &amp; Product)</h3>
+          <div class="tags">
+            <span class="tag">Snowflake</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Azure</span>
+            <span class="tag">Mixpanel</span>
+            <span class="tag">Amplitude</span>
+            <span class="tag">CleverTap</span>
+            <span class="tag">JIRA</span>
+            <span class="tag">Visio</span>
+            <span class="tag">draw.io</span>
+          </div>
+        </div>
+
+        <div class="skill-group-card">
+          <h3>Core Analytical Expertise</h3>
+          <div class="tags">
+            <span class="tag">Data &amp; Business Analytics</span>
+            <span class="tag">Predictive Modelling</span>
+            <span class="tag">Scenario Analysis</span>
+            <span class="tag">Big Data Mining</span>
+            <span class="tag">Statistical Analysis</span>
+            <span class="tag">ROI Projection</span>
+            <span class="tag">Root-Cause Analysis</span>
+            <span class="tag">A/B &amp; Hypothesis Testing</span>
+            <span class="tag">Data Visualisation</span>
+            <span class="tag">CLTV &amp; Cohort Analysis</span>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subsection-heading">Education</h3>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-date">Jan 2025 &ndash; Jan 2026</div>
+          <h4>MSc. Business Analytics</h4>
+          <div class="edu-school">Aston University, United Kingdom</div>
+          <p class="edu-detail">
+            Overall Mark: <strong>69% (Merit)</strong>. Distinction in 5 modules: Dissertation Project, Programming in Data Analytics, Data Mining &amp; Visualisation, Effective Management Consultancy, and Digital Advertising.
+          </p>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-date">Jun 2022 &ndash; Sep 2023</div>
+          <h4>Master of Business Administration (MBA)</h4>
+          <div class="edu-school">Malaysia University of Science &amp; Technology</div>
+          <p class="edu-detail">
+            Graduated with <strong>CGPA 3.83 / 4.00 (Grade A)</strong>, combining commercial leadership with strategic finance and decision-making.
+          </p>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-date">Jan 2015 &ndash; Dec 2017</div>
+          <h4>ABE UK Business Management</h4>
+          <div class="edu-school">Association of Business Executives (UK)</div>
+          <p class="edu-detail">
+            Completed <strong>Level 5 &amp; Level 6 Diploma</strong> in Business Management.
+          </p>
+        </div>
+      </div>
+
+      <h3 class="subsection-heading">Awards &amp; Recognition</h3>
+      <div class="awards-row">
+        <span class="award-pill">&#9733; Most Innovative Team Member Award &mdash; 2023 (Myanma Apex Bank)</span>
+        <span class="award-pill">&#9733; Excellent Employee of the Year &mdash; 2020 (Viettel Global, Mytel)</span>
+        <span class="award-pill">&#9733; Monthly Employee Award &mdash; Feb 2019 (Viettel Global, Mytel)</span>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== SCROLLING MARQUEE STRIP ===== -->
-  <section class="marquee-section" aria-label="Analytics tools and industries">
+  <section class="marquee-section" aria-label="Analytics tools and platforms">
     <div class="marquee-intro">
       <h3>Tools &amp; Platforms I work with.</h3>
-      <p>From raw SQL databases to executive-ready BI dashboards.</p>
+      <p>From SQL databases and ML models to cloud warehouses and executive BI dashboards.</p>
     </div>
 
     <div class="marquee-wrapper">
       <div class="marquee-track">
         <div class="marquee-group">
-          <span class="marquee-item">Power BI</span>
           <span class="marquee-item">SQL</span>
-          <span class="marquee-item">PostgreSQL</span>
-          <span class="marquee-item">Excel</span>
+          <span class="marquee-item">Power BI (DAX)</span>
+          <span class="marquee-item">Python</span>
+          <span class="marquee-item">Machine Learning</span>
+          <span class="marquee-item">Excel &amp; VBA</span>
           <span class="marquee-item">Power Query</span>
           <span class="marquee-item">Tableau</span>
-          <span class="marquee-item">Python</span>
-          <span class="marquee-item">DAX</span>
-          <span class="marquee-item">Looker Studio</span>
-          <span class="marquee-item">BigQuery</span>
+          <span class="marquee-item">SPSS &amp; SAS</span>
+          <span class="marquee-item">GA4</span>
+          <span class="marquee-item">Snowflake</span>
+          <span class="marquee-item">AWS &amp; Azure</span>
+          <span class="marquee-item">Mixpanel</span>
+          <span class="marquee-item">Amplitude</span>
+          <span class="marquee-item">CleverTap</span>
         </div>
         <!-- Exact duplicate for seamless infinite loop -->
         <div class="marquee-group" aria-hidden="true">
-          <span class="marquee-item">Power BI</span>
           <span class="marquee-item">SQL</span>
-          <span class="marquee-item">PostgreSQL</span>
-          <span class="marquee-item">Excel</span>
+          <span class="marquee-item">Power BI (DAX)</span>
+          <span class="marquee-item">Python</span>
+          <span class="marquee-item">Machine Learning</span>
+          <span class="marquee-item">Excel &amp; VBA</span>
           <span class="marquee-item">Power Query</span>
           <span class="marquee-item">Tableau</span>
-          <span class="marquee-item">Python</span>
-          <span class="marquee-item">DAX</span>
-          <span class="marquee-item">Looker Studio</span>
-          <span class="marquee-item">BigQuery</span>
+          <span class="marquee-item">SPSS &amp; SAS</span>
+          <span class="marquee-item">GA4</span>
+          <span class="marquee-item">Snowflake</span>
+          <span class="marquee-item">AWS &amp; Azure</span>
+          <span class="marquee-item">Mixpanel</span>
+          <span class="marquee-item">Amplitude</span>
+          <span class="marquee-item">CleverTap</span>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ===== GALLERY SECTION ===== -->
-  <section class="content-section" id="gallery">
+  <section class="content-section alt-bg" id="gallery">
     <div class="container">
       <div class="section-header">
         <span class="section-eyebrow">Visual Journey</span>
         <h2 class="section-title">Moments that matter.</h2>
-        <p class="section-lead">Dashboards, certificates, and project presentations. Click any card to view full screen.</p>
+        <p class="section-lead">Presentations, dashboards, and certificates. Click any photo card to view full screen.</p>
       </div>
 
       <div class="filter-bar" data-filter-group="gallery">
         <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="presentations">Presentations</button>
         <button class="filter-btn" data-filter="dashboards">Dashboards</button>
         <button class="filter-btn" data-filter="certificates">Certificates</button>
-        <button class="filter-btn" data-filter="presentations">Presentations</button>
       </div>
 
       <div class="gallery-grid" id="galleryGrid">
 
-        <div class="gallery-card" data-category="dashboards" onclick="openLightbox(this)">
-          <div class="gallery-img-wrap">
-            <img
-              src="images/churn-dashboard.png"
-              alt="Customer Churn Overview Dashboard"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-            />
-            <div class="img-fallback"><code>images/churn-dashboard.png</code></div>
-          </div>
-          <div class="gallery-body">
-            <div class="gallery-meta">
-              <span class="gallery-cat">Dashboards</span>
-              <span>2026</span>
-            </div>
-            <h3>Churn Overview Dashboard</h3>
-            <p class="gallery-sub">Power BI &middot; Executive Retention View</p>
-          </div>
-        </div>
-
-        <div class="gallery-card" data-category="certificates" onclick="openLightbox(this)">
-          <div class="gallery-img-wrap">
-            <img
-              src="images/certificate-preview.png"
-              alt="Data Analytics Certificate"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-            />
-            <div class="img-fallback"><code>images/certificate-preview.png</code></div>
-          </div>
-          <div class="gallery-body">
-            <div class="gallery-meta">
-              <span class="gallery-cat">Certificates</span>
-              <span>[Year]</span>
-            </div>
-            <h3>[Certification Name, e.g., PL-300 / Google Data Analytics]</h3>
-            <p class="gallery-sub">[Issuing Organization]</p>
-            <a
-              href="files/certificate.pdf"
-              target="_blank"
-              rel="noopener"
-              class="gallery-pdf-link"
-              onclick="event.stopPropagation();"
-            >
-              Open Certificate PDF
-            </a>
-          </div>
-        </div>
-
-      <!-- Presentation 1: Data Monetisation Project -->
+        <!-- Presentation 1: Data Monetisation Project -->
         <div class="gallery-card" data-category="presentations" onclick="openLightbox(this)">
           <div class="gallery-img-wrap">
             <img
@@ -1951,23 +2234,61 @@
           </div>
         </div>
 
-        <!-- Extra card revealed by Show More -->
+        <!-- Dashboard Placeholder -->
         <div class="gallery-card" data-extra="true" data-category="dashboards" onclick="openLightbox(this)">
           <div class="gallery-img-wrap">
             <img
-              src="images/churn-kpi-view.png"
-              alt="KPI Breakdown View"
+              src="images/churn-dashboard.png"
+              alt="Power BI Dashboard Sample Preview"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
             />
-            <div class="img-fallback"><code>images/churn-kpi-view.png</code></div>
+            <div class="img-fallback"><code>images/churn-dashboard.png</code></div>
           </div>
           <div class="gallery-body">
             <div class="gallery-meta">
               <span class="gallery-cat">Dashboards</span>
-              <span>2026</span>
+              <span>PDF Available</span>
             </div>
-            <h3>KPI Breakdown Page</h3>
-            <p class="gallery-sub">Power BI &middot; Regional Drill-Through</p>
+            <h3>Power BI Dashboard Sample</h3>
+            <p class="gallery-sub">Interactive BI &amp; Executive KPIs</p>
+            <a
+              href="Projects/Power%20BI%20Dashboard%20Sample.pdf"
+              target="_blank"
+              rel="noopener"
+              class="gallery-pdf-link"
+              onclick="event.stopPropagation();"
+            >
+              Open Dashboard PDF
+            </a>
+          </div>
+        </div>
+
+        <!-- Certificate Placeholder -->
+        <div class="gallery-card" data-extra="true" data-category="certificates" onclick="openLightbox(this)">
+          <div class="gallery-img-wrap">
+            <img
+              src="images/certificate-preview.png"
+              alt="Data Analytics Certificate"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="img-fallback"><code>images/certificate-preview.png</code></div>
+          </div>
+          <div class="gallery-body">
+            <div class="gallery-meta">
+              <span class="gallery-cat">Certificates</span>
+              <span>[Year]</span>
+            </div>
+            <h3>[Certification / Degree Preview]</h3>
+            <p class="gallery-sub">Aston University / IOA / Other</p>
+            <a
+              href="files/certificate.pdf"
+              target="_blank"
+              rel="noopener"
+              class="gallery-pdf-link"
+              onclick="event.stopPropagation();"
+            >
+              Open Certificate PDF
+            </a>
           </div>
         </div>
 
@@ -1979,8 +2300,8 @@
     </div>
   </section>
 
-  <!-- ===== CONTACT SECTION ===== -->
-  <section class="content-section alt-bg" id="contact">
+  <!-- ===== CONTACT SECTION (Email & Phone from CV) ===== -->
+  <section class="content-section" id="contact">
     <div class="container">
       <div class="section-header center">
         <span class="section-eyebrow">Contact</span>
@@ -1988,17 +2309,21 @@
           Let's create something<br />
           <span class="muted">extraordinary.</span>
         </h2>
-        <p class="section-lead">Open to Data Analyst, BI Developer, and Reporting Specialist roles.</p>
+        <p class="section-lead">Based in Birmingham, UK (willing to relocate). Open to Data Analyst, Business Strategist, and BI roles.</p>
       </div>
 
       <div class="contact-cards">
-        <!-- EDIT: Your real email address -->
-        <a href="mailto:you@example.com" class="contact-card">
+        <a href="mailto:zawye.chris@gmail.com" class="contact-card">
           <div class="contact-label">Email</div>
-          <div class="contact-value">you@example.com</div>
+          <div class="contact-value">zawye.chris@gmail.com</div>
         </a>
 
-        <!-- EDIT: Your real LinkedIn link -->
+        <a href="tel:+447557080375" class="contact-card">
+          <div class="contact-label">Phone</div>
+          <div class="contact-value">+44 7557 080375</div>
+        </a>
+
+        <!-- EDIT: Replace with your real LinkedIn URL -->
         <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener" class="contact-card">
           <div class="contact-label">LinkedIn</div>
           <div class="contact-value">in/your-profile</div>
@@ -2019,6 +2344,7 @@
       <a href="#projects">Projects</a>
       <a href="#testimonials">Testimonials</a>
       <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
       <a href="#gallery">Gallery</a>
       <a href="#contact">Contact</a>
       <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
@@ -2039,18 +2365,18 @@
         <span class="project-cat-badge" id="modalBadge"></span>
         <span class="project-date" id="modalDate"></span>
       </div>
-      <h2 id="modalTitle" style="font-size: 1.7rem; color: var(--headline); margin-bottom: 4px;"></h2>
+      <h2 id="modalTitle" style="font-size: 1.7rem; color: var(--headline); margin-bottom: 14px;"></h2>
       <img id="modalImg" class="modal-img" src="" alt="" />
       <div class="modal-block">
-        <h4>Problem</h4>
+        <h4>Context</h4>
         <p id="modalProblem"></p>
       </div>
       <div class="modal-block">
-        <h4>Approach</h4>
+        <h4>Work Sample Overview</h4>
         <p id="modalApproach"></p>
       </div>
       <div class="modal-block">
-        <h4>Outcome</h4>
+        <h4>Value</h4>
         <p id="modalOutcome"></p>
       </div>
       <div class="tags" id="modalTags" style="margin: 18px 0 22px;"></div>
@@ -2077,7 +2403,7 @@
     });
 
     // Active nav link highlight on scroll (with bottom-of-page fallback for Contact)
-    const sectionIds = ["about", "projects", "experience", "gallery", "contact"];
+    const sectionIds = ["about", "projects", "experience", "skills", "gallery", "contact"];
     const navAnchors = Array.from(navLinks.querySelectorAll("a"));
     function updateActiveNav() {
       const scrollPos = window.scrollY + 140;
@@ -2184,13 +2510,11 @@
         const actions = document.getElementById("modalActions");
         actions.innerHTML = "";
         if (card.dataset.pdf) {
-          actions.innerHTML += `<a href="${card.dataset.pdf}" target="_blank" rel="noopener" class="btn btn-primary" style="padding:10px 20px;font-size:0.85rem;">View PDF Report</a>`;
-        }
-        if (card.dataset.pbix) {
-          actions.innerHTML += `<a href="${card.dataset.pbix}" download class="btn btn-accent-outline" style="padding:10px 20px;font-size:0.85rem;">Download .pbix</a>`;
+          actions.innerHTML += `<a href="${card.dataset.pdf}" target="_blank" rel="noopener" class="btn btn-primary" style="padding:10px 20px;font-size:0.85rem;">Open PDF Report</a>`;
+          actions.innerHTML += `<a href="${card.dataset.pdf}" download class="btn btn-accent-outline" style="padding:10px 20px;font-size:0.85rem;">Download PDF</a>`;
         }
         if (card.dataset.github) {
-          actions.innerHTML += `<a href="${card.dataset.github}" target="_blank" rel="noopener" class="btn btn-ghost" style="padding:10px 20px;font-size:0.85rem;">GitHub Code</a>`;
+          actions.innerHTML += `<a href="${card.dataset.github}" target="_blank" rel="noopener" class="btn btn-ghost" style="padding:10px 20px;font-size:0.85rem;">View Folder on GitHub</a>`;
         }
 
         projectModal.classList.add("open");
