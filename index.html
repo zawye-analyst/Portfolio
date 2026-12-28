@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zaw Ye — Data Analyst &amp; Business Strategist</title>
+  <title>Zaw Ye — Business Architect | Data Analyst | Growth Marketing</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,25 +13,119 @@
   />
 
   <style>
+    /* ===== Base & Theme Variable Tokens ===== */
     :root {
-      --nav-bg: #eceee6;
-      --nav-text: #1c2026;
-      --nav-muted: #5f666f;
-      --bg-top: #373c44;
-      --bg-mid: #1a1f26;
-      --bg-deep: #0b0e12;
-      --bg-alt: #10151c;
-      --card-bg: rgba(255, 255, 255, 0.04);
-      --card-hover: rgba(255, 255, 255, 0.065);
-      --card-border: rgba(255, 255, 255, 0.11);
-      --headline: #eaecdf;
-      --text: #f3f5f8;
+      --available: #22c55e;
+      --accent-glow: rgba(56, 189, 248, 0.38);
+
+      /* Default: Black / Dark Section Tokens */
+      --section-bg: #0b0e12;
+      --headline: #f8fafc;
+      --headline-muted: #94a3b8;
+      --text: #e2e8f0;
       --text-muted: #a9b3c1;
       --accent: #38bdf8;
-      --accent-soft: rgba(56, 189, 248, 0.12);
-      --accent-border: rgba(56, 189, 248, 0.35);
-      --accent-glow: rgba(56, 189, 248, 0.35);
-      --available: #4ade80;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --accent-border: rgba(56, 189, 248, 0.38);
+      --accent-text: #a9e4ff;
+
+      --card-bg: rgba(255, 255, 255, 0.045);
+      --card-hover: rgba(255, 255, 255, 0.075);
+      --card-border: rgba(255, 255, 255, 0.13);
+
+      --tag-bg: rgba(255, 255, 255, 0.06);
+      --tag-border: rgba(255, 255, 255, 0.14);
+      --tag-text: #d6deea;
+
+      --filter-bg: rgba(255, 255, 255, 0.04);
+      --filter-border: rgba(255, 255, 255, 0.2);
+      --filter-text: #d1dae6;
+      --filter-active-bg: #38bdf8;
+      --filter-active-text: #06141f;
+
+      --btn-ghost-bg: rgba(255, 255, 255, 0.06);
+      --btn-ghost-text: #f1f5f9;
+      --btn-ghost-border: rgba(255, 255, 255, 0.36);
+      --btn-ghost-hover: rgba(255, 255, 255, 0.14);
+
+      --thumb-bg: #141a23;
+      --fallback-border: rgba(255, 255, 255, 0.22);
+      --divider-line: rgba(255, 255, 255, 0.09);
+      --card-shadow: none;
+    }
+
+    /* White / Light Section Tokens */
+    .theme-light {
+      --section-bg: #ffffff;
+      --headline: #0f172a;
+      --headline-muted: #64748b;
+      --text: #1e293b;
+      --text-muted: #475569;
+      --accent: #0284c7;
+      --accent-soft: rgba(2, 132, 199, 0.09);
+      --accent-border: rgba(2, 132, 199, 0.32);
+      --accent-text: #0369a1;
+
+      --card-bg: #f8fafc;
+      --card-hover: #f1f5f9;
+      --card-border: #e2e8f0;
+
+      --tag-bg: #f1f5f9;
+      --tag-border: #cbd5e1;
+      --tag-text: #334155;
+
+      --filter-bg: #ffffff;
+      --filter-border: #cbd5e1;
+      --filter-text: #334155;
+      --filter-active-bg: #0f172a;
+      --filter-active-text: #ffffff;
+
+      --btn-ghost-bg: #ffffff;
+      --btn-ghost-text: #0f172a;
+      --btn-ghost-border: #94a3b8;
+      --btn-ghost-hover: #f1f5f9;
+
+      --thumb-bg: #f1f5f9;
+      --fallback-border: #cbd5e1;
+      --divider-line: #e2e8f0;
+      --card-shadow: 0 8px 26px rgba(15, 23, 42, 0.06);
+    }
+
+    /* Explicit Black Section Tokens */
+    .theme-dark {
+      --section-bg: #0b0e12;
+      --headline: #f8fafc;
+      --headline-muted: #94a3b8;
+      --text: #e2e8f0;
+      --text-muted: #a9b3c1;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --accent-border: rgba(56, 189, 248, 0.38);
+      --accent-text: #a9e4ff;
+
+      --card-bg: rgba(255, 255, 255, 0.045);
+      --card-hover: rgba(255, 255, 255, 0.075);
+      --card-border: rgba(255, 255, 255, 0.13);
+
+      --tag-bg: rgba(255, 255, 255, 0.06);
+      --tag-border: rgba(255, 255, 255, 0.14);
+      --tag-text: #d6deea;
+
+      --filter-bg: rgba(255, 255, 255, 0.04);
+      --filter-border: rgba(255, 255, 255, 0.2);
+      --filter-text: #d1dae6;
+      --filter-active-bg: #38bdf8;
+      --filter-active-text: #06141f;
+
+      --btn-ghost-bg: rgba(255, 255, 255, 0.06);
+      --btn-ghost-text: #f1f5f9;
+      --btn-ghost-border: rgba(255, 255, 255, 0.36);
+      --btn-ghost-hover: rgba(255, 255, 255, 0.14);
+
+      --thumb-bg: #141a23;
+      --fallback-border: rgba(255, 255, 255, 0.22);
+      --divider-line: rgba(255, 255, 255, 0.09);
+      --card-shadow: none;
     }
 
     *, *::before, *::after {
@@ -46,7 +140,7 @@
 
     body {
       font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg-deep);
+      background-color: #0b0e12;
       color: var(--text);
       line-height: 1.65;
       overflow-x: hidden;
@@ -67,10 +161,11 @@
       top: 0;
       left: 0;
       right: 0;
-      height: 58px;
-      background: var(--nav-bg);
-      color: var(--nav-text);
-      border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+      height: 60px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      color: #0f172a;
+      border-bottom: 1px solid #e2e8f0;
       z-index: 1000;
       display: flex;
       align-items: center;
@@ -87,10 +182,10 @@
     }
 
     .nav-brand {
-      font-size: 1.05rem;
+      font-size: 1.08rem;
       font-weight: 800;
       letter-spacing: -0.02em;
-      color: var(--nav-text);
+      color: #0f172a;
     }
 
     .nav-links {
@@ -103,13 +198,13 @@
     .nav-links a {
       font-size: 0.87rem;
       font-weight: 500;
-      color: var(--nav-muted);
+      color: #475569;
       transition: color 0.2s ease;
     }
 
     .nav-links a:hover,
     .nav-links a.active {
-      color: var(--nav-text);
+      color: #0284c7;
       font-weight: 700;
     }
 
@@ -120,10 +215,10 @@
       cursor: pointer;
       padding: 6px;
       font-size: 1.35rem;
-      color: var(--nav-text);
+      color: #0f172a;
     }
 
-    /* ===== Full-Screen Hero ===== */
+    /* ===== 1. Full-Screen Hero (BLACK) ===== */
     .hero {
       min-height: 100vh;
       padding: 112px 24px 56px;
@@ -133,8 +228,9 @@
       justify-content: center;
       text-align: center;
       background:
-        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(120, 128, 138, 0.28), transparent 65%),
-        linear-gradient(180deg, var(--bg-top) 0%, #242930 34%, var(--bg-mid) 68%, var(--bg-deep) 100%);
+        radial-gradient(ellipse 75% 45% at 50% 0%, rgba(56, 189, 248, 0.14), transparent 65%),
+        linear-gradient(180deg, #161b22 0%, #0d1117 55%, #0b0e12 100%);
+      color: #f8fafc;
     }
 
     .status-pill {
@@ -144,36 +240,36 @@
       padding: 7px 16px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: #d6dce4;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #e2e8f0;
       font-size: 0.8rem;
       font-weight: 500;
-      margin-bottom: 34px;
+      margin-bottom: 30px;
       backdrop-filter: blur(6px);
     }
 
     .status-dot {
-      width: 7px;
-      height: 7px;
+      width: 8px;
+      height: 8px;
       border-radius: 50%;
-      background: var(--available);
-      box-shadow: 0 0 8px rgba(74, 222, 128, 0.8);
+      background: #4ade80;
+      box-shadow: 0 0 10px rgba(74, 222, 128, 0.85);
     }
 
     .hero-name {
-      font-size: clamp(2.9rem, 8.2vw, 5.9rem);
+      font-size: clamp(3rem, 8.2vw, 5.9rem);
       font-weight: 800;
       letter-spacing: -0.035em;
       line-height: 1.05;
-      color: var(--headline);
-      margin-bottom: 22px;
+      color: #f8fafc;
+      margin-bottom: 20px;
     }
 
     .hero-role {
-      font-size: clamp(1rem, 2.1vw, 1.38rem);
+      font-size: clamp(1.02rem, 2.15vw, 1.4rem);
       font-weight: 700;
-      color: #f4f6f9;
-      margin-bottom: 14px;
+      color: #f1f5f9;
+      margin-bottom: 16px;
     }
 
     .hero-role .divider {
@@ -183,10 +279,10 @@
     }
 
     .hero-tagline {
-      max-width: 650px;
-      font-size: clamp(0.98rem, 1.6vw, 1.12rem);
-      color: #ced5df;
-      line-height: 1.65;
+      max-width: 680px;
+      font-size: clamp(0.98rem, 1.6vw, 1.13rem);
+      color: #cbd5e1;
+      line-height: 1.68;
       margin-bottom: 42px;
     }
 
@@ -217,36 +313,35 @@
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, #2ca9f5, #47c5fb);
+      background: linear-gradient(135deg, #0ea5e9, #38bdf8);
       color: #ffffff;
       border: 1px solid transparent;
       box-shadow: 0 8px 26px var(--accent-glow);
     }
 
     .btn-primary:hover {
-      box-shadow: 0 10px 32px rgba(56, 189, 248, 0.52);
+      box-shadow: 0 10px 32px rgba(56, 189, 248, 0.56);
     }
 
     .btn-accent-outline {
-      background: rgba(56, 189, 248, 0.08);
-      color: #f3f7fc;
-      border: 1.5px solid var(--accent);
+      background: rgba(56, 189, 248, 0.1);
+      color: #f8fafc;
+      border: 1.5px solid #38bdf8;
     }
 
     .btn-accent-outline:hover {
-      background: rgba(56, 189, 248, 0.18);
+      background: rgba(56, 189, 248, 0.22);
       box-shadow: 0 0 24px rgba(56, 189, 248, 0.3);
     }
 
     .btn-ghost {
-      background: rgba(255, 255, 255, 0.04);
-      color: #e6ebf2;
-      border: 1px solid rgba(255, 255, 255, 0.34);
+      background: var(--btn-ghost-bg);
+      color: var(--btn-ghost-text);
+      border: 1px solid var(--btn-ghost-border);
     }
 
     .btn-ghost:hover {
-      background: rgba(255, 255, 255, 0.11);
-      border-color: rgba(255, 255, 255, 0.62);
+      background: var(--btn-ghost-hover);
     }
 
     .scroll-cue {
@@ -254,7 +349,7 @@
       flex-direction: column;
       align-items: center;
       gap: 10px;
-      color: rgba(255, 255, 255, 0.62);
+      color: rgba(255, 255, 255, 0.65);
       font-size: 0.68rem;
       letter-spacing: 0.18em;
       font-weight: 600;
@@ -264,19 +359,16 @@
     .scroll-line {
       width: 1px;
       height: 36px;
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.05));
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.06));
     }
 
     /* ===== Shared Section Styling ===== */
     section.content-section {
+      background-color: var(--section-bg);
+      color: var(--text);
       padding: 96px 24px;
-      scroll-margin-top: 58px;
-    }
-
-    section.alt-bg {
-      background: var(--bg-alt);
-      border-top: 1px solid rgba(255, 255, 255, 0.05);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      scroll-margin-top: 60px;
+      border-top: 1px solid var(--divider-line);
     }
 
     .container {
@@ -313,7 +405,7 @@
       border-radius: 999px;
       background: var(--accent-soft);
       border: 1px solid var(--accent-border);
-      color: #a9e4ff;
+      color: var(--accent-text);
       font-size: 0.78rem;
       font-weight: 600;
       margin-bottom: 18px;
@@ -329,7 +421,7 @@
     }
 
     .section-title .muted {
-      color: #8b96a7;
+      color: var(--headline-muted);
     }
 
     .section-lead {
@@ -338,11 +430,12 @@
     }
 
     .subsection-heading {
-      font-size: 1.3rem;
-      font-weight: 700;
+      font-size: 1.38rem;
+      font-weight: 800;
       color: var(--headline);
-      margin: 48px 0 18px;
+      margin: 52px 0 20px;
       letter-spacing: -0.015em;
+      scroll-margin-top: 84px;
     }
 
     /* ===== Filter Pills & Show More ===== */
@@ -356,9 +449,9 @@
     .filter-btn {
       padding: 8px 18px;
       border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      background: rgba(255, 255, 255, 0.03);
-      color: #cad3de;
+      border: 1px solid var(--filter-border);
+      background: var(--filter-bg);
+      color: var(--filter-text);
       font-size: 0.85rem;
       font-weight: 600;
       cursor: pointer;
@@ -366,15 +459,15 @@
     }
 
     .filter-btn:hover {
-      border-color: rgba(56, 189, 248, 0.5);
-      color: #ffffff;
+      border-color: var(--accent);
+      color: var(--headline);
     }
 
     .filter-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #07131d;
-      box-shadow: 0 4px 18px rgba(56, 189, 248, 0.3);
+      background: var(--filter-active-bg);
+      border-color: var(--filter-active-bg);
+      color: var(--filter-active-text);
+      box-shadow: 0 4px 16px rgba(2, 132, 199, 0.2);
     }
 
     .show-more-wrap {
@@ -388,9 +481,9 @@
       gap: 8px;
       padding: 11px 26px;
       border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      background: rgba(255, 255, 255, 0.04);
-      color: #e6ebf2;
+      border: 1px solid var(--filter-border);
+      background: var(--card-bg);
+      color: var(--headline);
       font-size: 0.88rem;
       font-weight: 600;
       cursor: pointer;
@@ -399,7 +492,7 @@
 
     .show-more-btn:hover {
       border-color: var(--accent);
-      background: rgba(56, 189, 248, 0.12);
+      background: var(--accent-soft);
       transform: translateY(-2px);
     }
 
@@ -419,7 +512,7 @@
       height: 100%;
       color: var(--text-muted);
       font-size: 0.8rem;
-      border: 1px dashed rgba(255, 255, 255, 0.18);
+      border: 1px dashed var(--fallback-border);
       border-radius: inherit;
     }
 
@@ -427,29 +520,10 @@
       margin-top: 6px;
       color: var(--accent);
       font-size: 0.76rem;
+      word-break: break-word;
     }
 
-    /* ===== About Section ===== */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 0.75fr;
-      gap: 52px;
-      align-items: center;
-    }
-
-    .about-copy p {
-      color: #cfd7e2;
-      font-size: 1.01rem;
-      margin-bottom: 16px;
-    }
-
-    .about-sub {
-      color: var(--accent);
-      font-weight: 600;
-      font-size: 1.03rem;
-      margin-bottom: 18px;
-    }
-
+    /* ===== Tags ===== */
     .tags {
       display: flex;
       flex-wrap: wrap;
@@ -459,17 +533,39 @@
     .tag {
       padding: 4px 11px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      color: #cfd8e3;
+      background: var(--tag-bg);
+      border: 1px solid var(--tag-border);
+      color: var(--tag-text);
       font-size: 0.76rem;
       font-weight: 500;
     }
 
     .tag.accent {
-      background: rgba(56, 189, 248, 0.1);
-      border-color: rgba(56, 189, 248, 0.28);
-      color: #bceaff;
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      color: var(--accent-text);
+      font-weight: 600;
+    }
+
+    /* ===== 2. About Section (WHITE) ===== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 52px;
+      align-items: center;
+    }
+
+    .about-copy p {
+      color: var(--text);
+      font-size: 1.02rem;
+      margin-bottom: 16px;
+    }
+
+    .about-sub {
+      color: var(--accent) !important;
+      font-weight: 700;
+      font-size: 1.05rem !important;
+      margin-bottom: 18px !important;
     }
 
     .profile-frame {
@@ -479,25 +575,26 @@
       margin-left: auto;
       border-radius: 24px;
       overflow: hidden;
-      background: var(--card-bg);
+      background: var(--thumb-bg);
       border: 1px solid var(--card-border);
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 22px 52px rgba(15, 23, 42, 0.14);
     }
 
     .profile-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center top;
       display: block;
     }
 
-    /* ===== Projects Grid (3-column for the 3 uploaded PDFs) ===== */
+    /* ===== 3. Projects Grid (BLACK) ===== */
     .projects-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 24px;
     }
 
@@ -508,13 +605,14 @@
       padding: 24px;
       display: flex;
       flex-direction: column;
+      box-shadow: var(--card-shadow);
       transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
     }
 
     .project-card:hover {
       transform: translateY(-4px);
       background: var(--card-hover);
-      border-color: rgba(56, 189, 248, 0.42);
+      border-color: var(--accent);
     }
 
     .project-top {
@@ -533,7 +631,7 @@
       border-radius: 999px;
       background: var(--accent-soft);
       border: 1px solid var(--accent-border);
-      color: #a9e4ff;
+      color: var(--accent-text);
       font-size: 0.7rem;
       font-weight: 700;
       letter-spacing: 0.06em;
@@ -546,25 +644,25 @@
       font-weight: 600;
     }
 
-    /* Styled PDF Cover Card inside each project card */
+    /* Styled PDF / Project Cover */
     .pdf-cover {
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       width: 100%;
-      aspect-ratio: 16 / 10;
+      aspect-ratio: 16 / 9;
       border-radius: 14px;
       padding: 18px 20px;
       margin-bottom: 18px;
       border: 1px solid rgba(56, 189, 248, 0.25);
       background:
-        radial-gradient(circle at 90% 15%, rgba(56, 189, 248, 0.24), transparent 55%),
+        radial-gradient(circle at 90% 15%, rgba(56, 189, 248, 0.22), transparent 55%),
         linear-gradient(145deg, #16202e 0%, #0f1621 100%);
-      transition: border-color 0.22s ease, transform 0.22s ease;
+      transition: border-color 0.22s ease;
     }
 
-    .pdf-cover:hover {
-      border-color: var(--accent);
+    a.pdf-cover:hover {
+      border-color: #38bdf8;
     }
 
     .pdf-cover-top {
@@ -580,26 +678,32 @@
       padding: 4px 10px;
       border-radius: 6px;
       background: rgba(239, 68, 68, 0.16);
-      border: 1px solid rgba(248, 113, 113, 0.4);
+      border: 1px solid rgba(248, 113, 113, 0.42);
       color: #fecaca;
-      font-size: 0.7rem;
+      font-size: 0.69rem;
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
     }
 
+    .pdf-chip.pending {
+      background: rgba(56, 189, 248, 0.14);
+      border-color: rgba(56, 189, 248, 0.4);
+      color: #bae6fd;
+    }
+
     .pdf-open-icon {
-      color: var(--accent);
+      color: #38bdf8;
       font-size: 0.82rem;
       font-weight: 600;
     }
 
     .pdf-cover-stat {
-      font-size: 1.55rem;
+      font-size: 1.48rem;
       font-weight: 800;
-      color: var(--headline);
+      color: #f8fafc;
       letter-spacing: -0.025em;
-      line-height: 1.15;
+      line-height: 1.18;
     }
 
     .pdf-cover-file {
@@ -640,8 +744,8 @@
       padding: 9px 17px;
       border-radius: 999px;
       border: 1px solid var(--accent);
-      background: rgba(56, 189, 248, 0.12);
-      color: #e9f8ff;
+      background: var(--accent-soft);
+      color: var(--headline);
       font-size: 0.83rem;
       font-weight: 600;
       cursor: pointer;
@@ -656,8 +760,8 @@
     .link-btn {
       padding: 9px 16px;
       border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      color: #dde5ef;
+      border: 1px solid var(--filter-border);
+      color: var(--text);
       font-size: 0.82rem;
       font-weight: 600;
       transition: border-color 0.2s ease, background 0.2s ease;
@@ -665,26 +769,26 @@
 
     .link-btn:hover {
       border-color: var(--accent);
-      background: rgba(255, 255, 255, 0.06);
+      background: var(--card-hover);
     }
 
-    /* ===== Testimonials Section ===== */
+    /* ===== 4. Testimonials Section (WHITE) ===== */
     .testimonial-box {
-      max-width: 820px;
+      max-width: 840px;
       margin: 0 auto;
-      background: linear-gradient(155deg, rgba(255, 255, 255, 0.05), rgba(56, 189, 248, 0.04));
+      background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 26px;
       padding: 48px 42px;
       text-align: center;
-      position: relative;
+      box-shadow: var(--card-shadow);
     }
 
     .quote-mark {
       font-size: 3.4rem;
       line-height: 1;
       color: var(--accent);
-      opacity: 0.7;
+      opacity: 0.8;
       margin-bottom: 14px;
       font-family: Georgia, serif;
     }
@@ -698,10 +802,10 @@
     }
 
     .testimonial-text {
-      font-size: clamp(1.06rem, 2vw, 1.3rem);
+      font-size: clamp(1.04rem, 1.9vw, 1.24rem);
       font-weight: 500;
-      color: #eef2f7;
-      line-height: 1.7;
+      color: var(--headline);
+      line-height: 1.72;
       margin-bottom: 30px;
     }
 
@@ -713,11 +817,11 @@
     }
 
     .author-initials {
-      width: 46px;
-      height: 46px;
+      width: 48px;
+      height: 48px;
       border-radius: 50%;
-      background: linear-gradient(135deg, #2ca9f5, #0ea5e9);
-      color: #06141f;
+      background: linear-gradient(135deg, #0284c7, #38bdf8);
+      color: #ffffff;
       font-weight: 800;
       font-size: 0.92rem;
       display: flex;
@@ -727,13 +831,13 @@
     }
 
     .author-name {
-      font-size: 0.98rem;
+      font-size: 1rem;
       font-weight: 700;
       color: var(--headline);
     }
 
     .author-role {
-      font-size: 0.82rem;
+      font-size: 0.84rem;
       color: var(--text-muted);
     }
 
@@ -746,19 +850,19 @@
     }
 
     .t-arrow {
-      width: 34px;
-      height: 34px;
+      width: 36px;
+      height: 36px;
       border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      background: rgba(255, 255, 255, 0.04);
-      color: #eef2f7;
+      border: 1px solid var(--filter-border);
+      background: #ffffff;
+      color: #0f172a;
       cursor: pointer;
       transition: all 0.2s ease;
     }
 
     .t-arrow:hover {
       border-color: var(--accent);
-      background: rgba(56, 189, 248, 0.14);
+      background: var(--accent-soft);
     }
 
     .t-dots {
@@ -771,7 +875,7 @@
       height: 8px;
       border-radius: 999px;
       border: none;
-      background: rgba(255, 255, 255, 0.24);
+      background: #cbd5e1;
       cursor: pointer;
       transition: all 0.2s ease;
     }
@@ -781,7 +885,7 @@
       background: var(--accent);
     }
 
-    /* ===== Experience & Highlights Section ===== */
+    /* ===== 5. Experience & Key Analytical Project Highlights (BLACK) ===== */
     .exp-list {
       display: flex;
       flex-direction: column;
@@ -798,7 +902,7 @@
 
     .exp-card:hover {
       background: var(--card-hover);
-      border-color: rgba(56, 189, 248, 0.35);
+      border-color: var(--accent-border);
     }
 
     .exp-header {
@@ -819,7 +923,7 @@
       text-transform: uppercase;
       background: var(--accent-soft);
       border: 1px solid var(--accent-border);
-      color: #a9e4ff;
+      color: var(--accent-text);
     }
 
     .exp-date {
@@ -842,7 +946,7 @@
 
     .exp-card ul {
       padding-left: 18px;
-      color: #ced6e0;
+      color: var(--text);
       font-size: 0.93rem;
       margin-bottom: 18px;
     }
@@ -884,9 +988,8 @@
       line-height: 1.55;
     }
 
-    /* Stats Strip below Experience */
     .stats-grid {
-      margin-top: 46px;
+      margin-top: 28px;
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 18px;
@@ -896,12 +999,12 @@
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 18px;
-      padding: 26px 20px;
+      padding: 26px 18px;
       text-align: center;
     }
 
     .stat-number {
-      font-size: clamp(1.9rem, 3.3vw, 2.55rem);
+      font-size: clamp(1.95rem, 3.3vw, 2.6rem);
       font-weight: 800;
       color: var(--headline);
       letter-spacing: -0.03em;
@@ -910,12 +1013,12 @@
     }
 
     .stat-label {
-      font-size: 0.85rem;
+      font-size: 0.86rem;
       color: var(--text-muted);
       font-weight: 500;
     }
 
-    /* ===== Skills & Education Section ===== */
+    /* ===== 6. Skills, Education & Awards (WHITE) ===== */
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -927,6 +1030,7 @@
       border: 1px solid var(--card-border);
       border-radius: 20px;
       padding: 26px;
+      box-shadow: var(--card-shadow);
     }
 
     .skill-group-card h3 {
@@ -951,6 +1055,7 @@
       border: 1px solid var(--card-border);
       border-radius: 18px;
       padding: 22px 24px;
+      box-shadow: var(--card-shadow);
     }
 
     .edu-date {
@@ -970,40 +1075,95 @@
 
     .edu-school {
       font-size: 0.88rem;
-      color: #d4dce6;
-      font-weight: 500;
+      color: var(--text);
+      font-weight: 600;
       margin-bottom: 8px;
     }
 
     .edu-detail {
-      font-size: 0.83rem;
+      font-size: 0.84rem;
       color: var(--text-muted);
       line-height: 1.55;
     }
 
-    .awards-row {
-      margin-top: 22px;
+    /* Awards & Certificate Image Cards */
+    .awards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .award-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 18px;
+      overflow: hidden;
       display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
+      flex-direction: column;
+      cursor: pointer;
+      box-shadow: var(--card-shadow);
+      transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
-    .award-pill {
-      padding: 8px 15px;
+    .award-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+
+    .award-img-wrap {
+      aspect-ratio: 4 / 3;
+      background: #f1f5f9;
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .award-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .award-body {
+      padding: 18px 20px;
+    }
+
+    .award-year {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #b45309;
+      background: #fef3c7;
+      border: 1px solid #fde68a;
+      padding: 3px 10px;
       border-radius: 999px;
-      background: rgba(250, 204, 21, 0.08);
-      border: 1px solid rgba(250, 204, 21, 0.3);
-      color: #fef08a;
-      font-size: 0.82rem;
-      font-weight: 600;
+      margin-bottom: 8px;
     }
 
-    /* ===== Marquee Strip (Tools) ===== */
+    .award-body h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--headline);
+      margin-bottom: 4px;
+    }
+
+    .award-sub {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* ===== 7. Scrolling Marquee Strip (BLACK) ===== */
     .marquee-section {
-      padding: 58px 0;
-      background: #0d1117;
-      border-top: 1px solid rgba(255, 255, 255, 0.05);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      padding: 60px 0;
+      background: #0b0e12;
+      color: #f8fafc;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
       overflow: hidden;
     }
 
@@ -1014,15 +1174,15 @@
     }
 
     .marquee-intro h3 {
-      font-size: 1.15rem;
+      font-size: 1.2rem;
       font-weight: 700;
-      color: var(--headline);
+      color: #f8fafc;
       margin-bottom: 6px;
     }
 
     .marquee-intro p {
       font-size: 0.9rem;
-      color: var(--text-muted);
+      color: #a9b3c1;
     }
 
     .marquee-wrapper {
@@ -1052,9 +1212,9 @@
     .marquee-item {
       padding: 11px 24px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      color: #dfe6ef;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #e2e8f0;
       font-size: 0.9rem;
       font-weight: 700;
       letter-spacing: 0.01em;
@@ -1070,10 +1230,10 @@
       .marquee-track { animation: none; }
     }
 
-    /* ===== Gallery Grid ===== */
+    /* ===== 8. Gallery / Moments that matter (WHITE) ===== */
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
       gap: 22px;
     }
 
@@ -1085,17 +1245,18 @@
       display: flex;
       flex-direction: column;
       cursor: pointer;
+      box-shadow: var(--card-shadow);
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
     .gallery-card:hover {
       transform: translateY(-4px);
-      border-color: rgba(56, 189, 248, 0.45);
+      border-color: var(--accent);
     }
 
     .gallery-img-wrap {
       aspect-ratio: 16 / 10;
-      background: #141921;
+      background: var(--thumb-bg);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1120,9 +1281,10 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       color: var(--text-muted);
       margin-bottom: 6px;
+      gap: 8px;
     }
 
     .gallery-cat {
@@ -1133,31 +1295,22 @@
     }
 
     .gallery-body h3 {
-      font-size: 1.02rem;
+      font-size: 1rem;
       color: var(--headline);
-      margin-bottom: 4px;
+      margin-bottom: 5px;
+      line-height: 1.35;
     }
 
     .gallery-sub {
       font-size: 0.84rem;
       color: var(--text-muted);
-      margin-bottom: 12px;
     }
 
-    .gallery-pdf-link {
-      margin-top: auto;
-      align-self: flex-start;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: #8eddff;
-      text-decoration: underline;
-    }
-
-    /* ===== Contact & Footer ===== */
+    /* ===== 9. Contact Section (BLACK) ===== */
     .contact-cards {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
       margin-top: 38px;
     }
 
@@ -1165,15 +1318,15 @@
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       border-radius: 18px;
-      padding: 26px 18px;
+      padding: 28px 20px;
       text-align: center;
       transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
 
     .contact-card:hover {
       transform: translateY(-4px);
-      border-color: rgba(56, 189, 248, 0.5);
-      background: rgba(56, 189, 248, 0.06);
+      border-color: var(--accent);
+      background: rgba(56, 189, 248, 0.08);
     }
 
     .contact-label {
@@ -1186,15 +1339,17 @@
     }
 
     .contact-value {
-      font-size: 0.94rem;
+      font-size: 0.96rem;
       font-weight: 600;
       color: var(--headline);
       word-break: break-word;
     }
 
+    /* ===== 10. Footer (WHITE) ===== */
     footer {
-      background: #080b0f;
-      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      background: #f8fafc;
+      color: #0f172a;
+      border-top: 1px solid #e2e8f0;
       padding: 40px 24px 48px;
       text-align: center;
     }
@@ -1203,29 +1358,31 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 20px;
+      gap: 22px;
       margin-bottom: 22px;
     }
 
     .footer-links a {
-      font-size: 0.85rem;
-      color: #a9b3c1;
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: #475569;
       transition: color 0.2s ease;
     }
 
     .footer-links a:hover {
-      color: var(--headline);
+      color: #0284c7;
     }
 
     .footer-copy {
-      font-size: 0.82rem;
-      color: #7c8594;
+      font-size: 0.83rem;
+      color: #475569;
+      font-weight: 600;
       margin-bottom: 4px;
     }
 
     .footer-note {
       font-size: 0.78rem;
-      color: #5b6472;
+      color: #64748b;
     }
 
     /* ===== Floating Back-to-Top ===== */
@@ -1236,26 +1393,27 @@
       width: 44px;
       height: 44px;
       border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      background: rgba(20, 24, 30, 0.82);
-      color: #f3f5f8;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(15, 23, 42, 0.88);
+      color: #ffffff;
       font-size: 1.1rem;
       display: flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
       backdrop-filter: blur(8px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
       z-index: 900;
       transition: background 0.2s ease, transform 0.2s ease, border-color 0.2s ease;
     }
 
     .back-to-top:hover {
-      background: rgba(56, 189, 248, 0.22);
-      border-color: var(--accent);
+      background: #0284c7;
+      border-color: #38bdf8;
       transform: translateY(-3px);
     }
 
-    /* ===== Modals (Project Case Study + Gallery Lightbox) ===== */
+    /* ===== Modals (Project Case Study + Gallery/Award Lightbox) ===== */
     .modal-overlay {
       display: none;
       position: fixed;
@@ -1278,6 +1436,7 @@
       max-height: 88vh;
       overflow-y: auto;
       background: #121720;
+      color: #f1f5f9;
       border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: 22px;
       padding: 32px;
@@ -1291,8 +1450,8 @@
       width: 36px;
       height: 36px;
       border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.08);
       color: #ffffff;
       font-size: 1.35rem;
       cursor: pointer;
@@ -1300,18 +1459,24 @@
     }
 
     .modal-close:hover {
-      border-color: var(--accent);
-      color: var(--accent);
+      border-color: #38bdf8;
+      color: #38bdf8;
     }
 
-    .modal-img {
-      width: 100%;
-      max-height: 320px;
-      object-fit: cover;
-      border-radius: 12px;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      margin: 18px 0;
-      display: block;
+    .modal-panel .project-cat-badge {
+      background: rgba(56, 189, 248, 0.14);
+      border-color: rgba(56, 189, 248, 0.38);
+      color: #a9e4ff;
+    }
+
+    .modal-panel .project-date {
+      color: #a9b3c1;
+    }
+
+    .modal-panel .tag {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(255, 255, 255, 0.16);
+      color: #dbe4ef;
     }
 
     .modal-block {
@@ -1322,13 +1487,25 @@
       font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.12em;
-      color: var(--accent);
+      color: #38bdf8;
       margin-bottom: 4px;
     }
 
     .modal-block p {
       color: #d4dde8;
       font-size: 0.94rem;
+    }
+
+    .pending-note {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 15px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #bae6fd;
+      font-size: 0.82rem;
+      font-weight: 600;
     }
 
     .lightbox-inner {
@@ -1339,26 +1516,23 @@
       max-width: 92vw;
       max-height: 80vh;
       border-radius: 12px;
-      border: 1px solid rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: #0b0e12;
     }
 
     .lightbox-caption {
       margin-top: 14px;
       text-align: center;
-      color: #dce4ee;
+      color: #e2e8f0;
       font-size: 0.95rem;
     }
 
     /* ===== Responsive ===== */
     @media (max-width: 980px) {
-      .projects-grid,
       .skills-grid,
-      .edu-grid {
+      .edu-grid,
+      .awards-grid {
         grid-template-columns: 1fr 1fr;
-      }
-
-      .contact-cards {
-        grid-template-columns: repeat(2, 1fr);
       }
     }
 
@@ -1381,6 +1555,7 @@
       .projects-grid,
       .skills-grid,
       .edu-grid,
+      .awards-grid,
       .contact-cards {
         grid-template-columns: 1fr;
       }
@@ -1392,14 +1567,14 @@
       .nav-links {
         display: none;
         position: absolute;
-        top: 58px;
+        top: 60px;
         left: 0;
         right: 0;
-        background: var(--nav-bg);
+        background: #ffffff;
         flex-direction: column;
         padding: 18px 24px;
         gap: 16px;
-        border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+        border-bottom: 1px solid #e2e8f0;
       }
 
       .nav-links.open {
@@ -1424,7 +1599,7 @@
 </head>
 <body>
 
-  <!-- ===== TOP NAVIGATION BAR ===== -->
+  <!-- ===== TOP NAVIGATION BAR (LIGHT) ===== -->
   <nav class="navbar">
     <div class="nav-inner">
       <a href="#top" class="nav-brand">Zaw Ye</a>
@@ -1434,6 +1609,7 @@
       <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#gallery">Gallery</a></li>
@@ -1442,7 +1618,7 @@
     </div>
   </nav>
 
-  <!-- ===== HERO SECTION ===== -->
+  <!-- ===== 1. HERO SECTION (BLACK) ===== -->
   <header class="hero" id="top">
     <div class="status-pill">
       <span class="status-dot"></span>
@@ -1452,16 +1628,15 @@
     <h1 class="hero-name">Zaw Ye</h1>
 
     <p class="hero-role">
-      Data Analyst <span class="divider">|</span> Business Strategist <span class="divider">|</span> MSc Business Analytics
+      Business Architect <span class="divider">|</span> Data Analyst <span class="divider">|</span> Growth Marketing
     </p>
 
     <p class="hero-tagline">
-      MBA-qualified strategist and data analyst with 9 years of experience across telecom, banking, and advertising—turning complex datasets into double-digit growth and multi-million-dollar revenue gains.
+      MBA-qualified strategist and data analyst with 9 years of experience across telecom, banking, and advertising, turning complex datasets into double-digit growth and multi-million-dollar revenue gains.
     </p>
 
     <div class="hero-actions">
-      <!-- Upload your CV renamed as files/resume.pdf -->
-      <a href="files/resume.pdf" target="_blank" rel="noopener" class="btn btn-primary">Resume (PDF)</a>
+      <a href="#key-highlights" class="btn btn-primary">Key Analytical Project</a>
       <a href="#projects" class="btn btn-accent-outline">Explore my work &rsaquo;</a>
       <a href="#contact" class="btn btn-ghost">Get in touch</a>
     </div>
@@ -1472,8 +1647,8 @@
     </a>
   </header>
 
-  <!-- ===== ABOUT SECTION (Personal Summary from CV) ===== -->
-  <section class="content-section" id="about">
+  <!-- ===== 2. ABOUT SECTION (WHITE) ===== -->
+  <section class="content-section theme-light" id="about">
     <div class="container">
       <div class="about-grid">
         <div class="about-copy">
@@ -1487,17 +1662,11 @@
           <p class="about-sub">Nine years turning structured and unstructured data into commercial and retention growth.</p>
 
           <p>
-            I am an MBA-qualified business strategist and data analyst with nine years of experience across
-            <strong>telecom, banking, and advertising</strong>. Having recently completed my
-            <strong>MSc in Business Analytics at Aston University</strong> (Merit, 69%, with Distinctions in five modules),
-            I pair a commercial strategy background with statistical analysis, predictive modelling, scenario planning,
-            ROI projection, root-cause analysis, machine learning, data mining, and visualisation.
+            I am an MBA-qualified business strategist and data analyst with nine years of experience across telecom, banking, and advertising. Having recently completed my MSc in Business Analytics at Aston University, I pair a commercial strategy background with statistical analysis, predictive modelling, scenario planning, ROI projection, root-cause analysis, machine learning, data mining, and visualisation.
           </p>
 
           <p>
-            Across acquisition, retention, and product strategy roles, I have delivered high-impact outcomes—achieving
-            double-digit YOY growth and multi-million-dollar incremental revenue gains through rigorous data analysis and
-            clear stakeholder storytelling.
+            Across acquisition, retention, and product strategy roles, I have delivered high-impact outcomes, achieving double-digit YOY growth and multi-million-dollar incremental revenue gains through rigorous data analysis and clear stakeholder storytelling.
           </p>
 
           <div class="tags">
@@ -1509,10 +1678,10 @@
         </div>
 
         <div class="profile-frame">
-          <!-- Upload your headshot to images/profile-photo.jpg -->
+          <!-- EDIT: Ensure your headshot inside images/ is named profile-photo.jpg (or update src below) -->
           <img
             src="images/profile-photo.jpg"
-            alt="Zaw Ye portrait"
+            alt="Zaw Ye profile portrait"
             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
           />
           <div class="img-fallback">
@@ -1524,42 +1693,170 @@
     </div>
   </section>
 
-  <!-- ===== PROJECTS SECTION (Linked to your 3 uploaded PDFs in Projects/) ===== -->
-  <section class="content-section alt-bg" id="projects">
+  <!-- ===== 3. WORK SAMPLES & REPORTS (BLACK) ===== -->
+  <section class="content-section theme-dark" id="projects">
     <div class="container">
       <div class="section-header">
-        <span class="section-eyebrow">Work Samples &amp; Reports</span>
+        <span class="section-eyebrow">Work Sample &amp; Report</span>
         <h2 class="section-title">
           Where analysis meets <span class="muted">commercial precision.</span>
         </h2>
-        <p class="section-lead">Downloadable PDF work samples covering churn segmentation, Power BI dashboards, and revenue growth.</p>
+        <p class="section-lead">Work samples, Power BI dashboards, machine learning coding, and MSc strategy projects.</p>
       </div>
 
       <!-- Filter Pills -->
       <div class="filter-bar" data-filter-group="projects">
         <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="powerbi">Power BI</button>
-        <button class="filter-btn" data-filter="sql">SQL</button>
-        <button class="filter-btn" data-filter="churn">Churn &amp; CRM</button>
-        <button class="filter-btn" data-filter="revenue">Revenue Growth</button>
+        <button class="filter-btn" data-filter="work-sample">Work Sample</button>
+        <button class="filter-btn" data-filter="power-bi">Power BI Dashboard Sample</button>
+        <button class="filter-btn" data-filter="other-projects">Other Projects</button>
       </div>
 
       <!-- Projects Grid -->
       <div class="projects-grid" id="projectsGrid">
 
-        <!-- PDF Project 1: CHURN analysis & Segmentation Work Sample.pdf -->
+        <!-- Work Sample 1: Gamification Project -->
+        <!-- EDIT: Once uploaded to Projects/, paste the PDF path into data-pdf="" and add an Open PDF link -->
         <article
           class="project-card"
-          data-category="churn sql powerbi"
-          data-problem="High-value customer bases risk silent attrition when retention teams lack clear churn diagnostics and behavioural segmentation."
-          data-approach="Work sample PDF presenting churn analysis and customer segmentation—aligned with cohort, CRM, and SQL/BI modelling approaches."
-          data-outcome="Supports targeted retention campaigns and sharper CRM prioritisation. Open the full PDF below to inspect the methodology and visuals."
-          data-pdf="Projects/CHURN%20analysis%20%26%20Segmentation%20Work%20Sample.pdf"
-          data-github="https://github.com/zawyechris-007/Testing/tree/main/Projects"
+          data-category="work-sample"
+          data-problem="Needed a rigorous commercial business case before scaling gamification campaigns to drive higher mobile app engagement and revenue."
+          data-approach="Developed the business case using scenario analysis and revenue modelling to evaluate reward mechanics and projected campaign uplift."
+          data-outcome="Drove $5.6M in incremental campaign revenue at ATOM compared to the previous campaign."
+          data-pdf=""
         >
           <div class="project-top">
-            <span class="project-cat-badge">Churn &amp; Segmentation</span>
-            <span class="project-date">PDF Sample</span>
+            <span class="project-cat-badge">Work Sample</span>
+            <span class="project-date">ATOM &middot; 2024</span>
+          </div>
+
+          <div class="pdf-cover">
+            <div class="pdf-cover-top">
+              <span class="pdf-chip pending">Work Sample</span>
+              <span class="pdf-open-icon">Details &#8599;</span>
+            </div>
+            <div class="pdf-cover-stat">$5.6M Incremental Revenue</div>
+            <div class="pdf-cover-file">Gamification Project &middot; Upload PDF to Projects/</div>
+          </div>
+
+          <h3>Gamification Project</h3>
+          <p class="project-summary">
+            Scenario analysis and revenue modelling business case supporting gamified in-app campaigns that delivered $5.6M incremental revenue.
+          </p>
+          <div class="tags">
+            <span class="tag">Scenario Analysis</span>
+            <span class="tag">Revenue Modelling</span>
+            <span class="tag">Gamification</span>
+            <span class="tag">ROI Projection</span>
+          </div>
+          <div class="project-actions">
+            <button class="view-project-btn" type="button">View Details</button>
+          </div>
+        </article>
+
+        <!-- Work Sample 2: Data Monetisation Project -->
+        <!-- EDIT: Once uploaded to Projects/, paste the PDF path into data-pdf="" and add an Open PDF link -->
+        <article
+          class="project-card"
+          data-category="work-sample"
+          data-problem="Standardised data packs left incremental revenue untapped across diverse subscriber usage patterns."
+          data-approach="Analysed data grids and data user profiles to identify high-value segments and design personalised product offers."
+          data-outcome="Achieved +14% YOY data revenue growth at ATOM in 2024."
+          data-pdf=""
+        >
+          <div class="project-top">
+            <span class="project-cat-badge">Work Sample</span>
+            <span class="project-date">ATOM &middot; 2024</span>
+          </div>
+
+          <div class="pdf-cover">
+            <div class="pdf-cover-top">
+              <span class="pdf-chip pending">Work Sample</span>
+              <span class="pdf-open-icon">Details &#8599;</span>
+            </div>
+            <div class="pdf-cover-stat">+14% YOY Data Revenue</div>
+            <div class="pdf-cover-file">Data Monetisation Project &middot; Upload PDF to Projects/</div>
+          </div>
+
+          <h3>Data Monetisation Project</h3>
+          <p class="project-summary">
+            Data grid and user-profile segmentation project recommending personalised data offers that generated +14% YOY revenue growth.
+          </p>
+          <div class="tags">
+            <span class="tag">Data Monetisation</span>
+            <span class="tag">Segmentation</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Product Strategy</span>
+          </div>
+          <div class="project-actions">
+            <button class="view-project-btn" type="button">View Details</button>
+          </div>
+        </article>
+
+        <!-- Work Sample 3: Revenue Growth Campaign (Linked PDF) -->
+        <article
+          class="project-card"
+          data-category="work-sample"
+          data-problem="Driving sustainable top-line growth requires sizing product opportunities, evaluating channel economics, and prioritising high-ROI initiatives."
+          data-approach="Commercial analysis and SQL product deep dives across channels and CLTV metrics to guide growth marketing campaigns (+16% and +20% YOY core product revenue growth in 2023 and 2024)."
+          data-outcome="Provides structured analytical insights supporting growth planning and ROI decisions. Open the full PDF to inspect the work sample."
+          data-pdf="Projects/Revenue%20Growth%20Work%20Sample%20-%20Zaw%20Ye.pdf"
+        >
+          <div class="project-top">
+            <span class="project-cat-badge">Work Sample</span>
+            <span class="project-date">PDF Report</span>
+          </div>
+
+          <a
+            href="Projects/Revenue%20Growth%20Work%20Sample%20-%20Zaw%20Ye.pdf"
+            target="_blank"
+            rel="noopener"
+            class="pdf-cover"
+            aria-label="Open Revenue Growth Work Sample PDF"
+          >
+            <div class="pdf-cover-top">
+              <span class="pdf-chip">PDF Report</span>
+              <span class="pdf-open-icon">Open &#8599;</span>
+            </div>
+            <div class="pdf-cover-stat">Revenue Growth Campaign</div>
+            <div class="pdf-cover-file">Revenue Growth Work Sample - Zaw Ye.pdf</div>
+          </a>
+
+          <h3>Revenue Growth Campaign</h3>
+          <p class="project-summary">
+            Commercial strategy and analytics work sample focusing on revenue drivers, opportunity sizing, and data-backed growth plans.
+          </p>
+          <div class="tags">
+            <span class="tag">Revenue Growth</span>
+            <span class="tag">ROI Projection</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Growth Marketing</span>
+          </div>
+          <div class="project-actions">
+            <button class="view-project-btn" type="button">View Details</button>
+            <a
+              href="Projects/Revenue%20Growth%20Work%20Sample%20-%20Zaw%20Ye.pdf"
+              target="_blank"
+              rel="noopener"
+              class="link-btn"
+            >
+              Open PDF
+            </a>
+          </div>
+        </article>
+
+        <!-- Work Sample 4: CHURN Analysis & Segmentation (Linked PDF) -->
+        <article
+          class="project-card"
+          data-category="work-sample"
+          data-problem="High-value customer bases risk silent attrition when retention teams lack clear churn diagnostics and behavioural segmentation."
+          data-approach="Led cohort and churn analysis to refine CRM segmentation and recommend targeted retention initiatives using SQL and BI tools."
+          data-outcome="Increased active high-ARPU data user retention by +23% YOY and reduced churn rate by 10% in 2024. Open the PDF to inspect the full sample."
+          data-pdf="Projects/CHURN%20analysis%20%26%20Segmentation%20Work%20Sample.pdf"
+        >
+          <div class="project-top">
+            <span class="project-cat-badge">Work Sample</span>
+            <span class="project-date">PDF Report</span>
           </div>
 
           <a
@@ -1579,7 +1876,7 @@
 
           <h3>CHURN Analysis &amp; Segmentation</h3>
           <p class="project-summary">
-            Analytical work sample examining customer churn patterns and actionable segmentation to guide targeted retention initiatives.
+            Analytical work sample examining customer churn patterns and actionable CRM segmentation to guide targeted retention initiatives.
           </p>
           <div class="tags">
             <span class="tag">Churn Analysis</span>
@@ -1600,19 +1897,18 @@
           </div>
         </article>
 
-        <!-- PDF Project 2: Power BI Dashboard Sample.pdf -->
+        <!-- Power BI Dashboard Sample 1: Power BI Dashboard (Linked PDF) -->
         <article
           class="project-card"
-          data-category="powerbi"
+          data-category="power-bi"
           data-problem="Business stakeholders need intuitive, decision-ready dashboards rather than static spreadsheets to monitor KPIs and performance trends."
           data-approach="Work sample PDF demonstrating Power BI dashboard layout, DAX KPI tracking, and visual storytelling for management reporting."
-          data-outcome="Delivers a clear executive view of key business metrics. Open the full PDF below to view the dashboard sample pages."
+          data-outcome="Delivers a clear executive view of key business metrics. Open the full PDF to view the dashboard sample pages."
           data-pdf="Projects/Power%20BI%20Dashboard%20Sample.pdf"
-          data-github="https://github.com/zawyechris-007/Testing/tree/main/Projects"
         >
           <div class="project-top">
-            <span class="project-cat-badge">Power BI &middot; Reporting</span>
-            <span class="project-date">PDF Sample</span>
+            <span class="project-cat-badge">Power BI Dashboard Sample</span>
+            <span class="project-date">PDF Report</span>
           </div>
 
           <a
@@ -1626,11 +1922,11 @@
               <span class="pdf-chip">PDF Report</span>
               <span class="pdf-open-icon">Open &#8599;</span>
             </div>
-            <div class="pdf-cover-stat">Executive Power BI Dashboards</div>
+            <div class="pdf-cover-stat">Power BI Dashboard</div>
             <div class="pdf-cover-file">Power BI Dashboard Sample.pdf</div>
           </a>
 
-          <h3>Power BI Dashboard Sample</h3>
+          <h3>Power BI Dashboard</h3>
           <p class="project-summary">
             Portfolio export showcasing interactive Power BI dashboard design, structured KPI hierarchies, and executive reporting clarity.
           </p>
@@ -1653,56 +1949,81 @@
           </div>
         </article>
 
-        <!-- PDF Project 3: Revenue Growth Work Sample - Zaw Ye.pdf -->
+        <!-- Other Projects 1: Data Mining & ML Coding -->
+        <!-- EDIT: Once uploaded to Projects/, paste the file/PDF path into data-pdf="" -->
         <article
           class="project-card"
-          data-category="revenue sql"
-          data-problem="Driving sustainable top-line growth requires sizing product opportunities, evaluating channel economics, and prioritising high-ROI initiatives."
-          data-approach="Work sample PDF detailing commercial analysis, opportunity sizing, and data-driven recommendations to accelerate revenue growth."
-          data-outcome="Provides structured analytical insights supporting growth planning and ROI decisions. Open the PDF below to review the full sample."
-          data-pdf="Projects/Revenue%20Growth%20Work%20Sample%20-%20Zaw%20Ye.pdf"
-          data-github="https://github.com/zawyechris-007/Testing/tree/main/Projects"
+          data-category="other-projects"
+          data-problem="Extracting predictive signals from complex structured and unstructured datasets requires disciplined coding, feature engineering, and model evaluation."
+          data-approach="Data mining and machine learning coding work applying Python, statistical modelling, and visualisation techniques (Distinction achieved in Data Mining & Visualisation and Programming in Data Analytics at Aston University)."
+          data-outcome="Demonstrates end-to-end coding workflow from exploratory analysis through predictive modelling and visualisation."
+          data-pdf=""
         >
           <div class="project-top">
-            <span class="project-cat-badge">Revenue Growth &middot; Strategy</span>
-            <span class="project-date">PDF Sample</span>
+            <span class="project-cat-badge">Other Projects</span>
+            <span class="project-date">Python &amp; ML</span>
           </div>
 
-          <a
-            href="Projects/Revenue%20Growth%20Work%20Sample%20-%20Zaw%20Ye.pdf"
-            target="_blank"
-            rel="noopener"
-            class="pdf-cover"
-            aria-label="Open Revenue Growth Work Sample PDF"
-          >
+          <div class="pdf-cover">
             <div class="pdf-cover-top">
-              <span class="pdf-chip">PDF Report</span>
-              <span class="pdf-open-icon">Open &#8599;</span>
+              <span class="pdf-chip pending">Other Project</span>
+              <span class="pdf-open-icon">Details &#8599;</span>
             </div>
-            <div class="pdf-cover-stat">Revenue Growth Analysis</div>
-            <div class="pdf-cover-file">Revenue Growth Work Sample - Zaw Ye.pdf</div>
-          </a>
+            <div class="pdf-cover-stat">Data Mining &amp; ML Coding</div>
+            <div class="pdf-cover-file">Upload PDF / Notebook Report to Projects/</div>
+          </div>
 
-          <h3>Revenue Growth Work Sample</h3>
+          <h3>Data Mining &amp; ML Coding</h3>
           <p class="project-summary">
-            Commercial strategy and analytics work sample focusing on revenue drivers, opportunity sizing, and data-backed growth plans.
+            Applied machine learning, data mining, and visualisation project built with Python and statistical modelling techniques.
           </p>
           <div class="tags">
-            <span class="tag">Revenue Growth</span>
-            <span class="tag">ROI Projection</span>
-            <span class="tag">SQL</span>
-            <span class="tag">Strategy</span>
+            <span class="tag">Python</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Data Mining</span>
+            <span class="tag">Visualisation</span>
           </div>
           <div class="project-actions">
             <button class="view-project-btn" type="button">View Details</button>
-            <a
-              href="Projects/Revenue%20Growth%20Work%20Sample%20-%20Zaw%20Ye.pdf"
-              target="_blank"
-              rel="noopener"
-              class="link-btn"
-            >
-              Open PDF
-            </a>
+          </div>
+        </article>
+
+        <!-- Other Projects 2: Aston Villa - Global Awareness & Fan Engagement Plan (MSc. Project) -->
+        <!-- EDIT: Once uploaded to Projects/, paste the PDF path into data-pdf="" -->
+        <article
+          class="project-card"
+          data-category="other-projects"
+          data-problem="Growing a global football club's international reach requires targeted fan engagement strategies grounded in audience insights and commercial planning."
+          data-approach="Strategic MSc Business Analytics project developing a global awareness and fan engagement plan for Aston Villa at Aston University."
+          data-outcome="Structured commercial and digital engagement recommendations tailored to expand international awareness and fan interaction."
+          data-pdf=""
+        >
+          <div class="project-top">
+            <span class="project-cat-badge">Other Projects</span>
+            <span class="project-date">MSc Project</span>
+          </div>
+
+          <div class="pdf-cover">
+            <div class="pdf-cover-top">
+              <span class="pdf-chip pending">MSc Project</span>
+              <span class="pdf-open-icon">Details &#8599;</span>
+            </div>
+            <div class="pdf-cover-stat">Aston Villa Fan Engagement</div>
+            <div class="pdf-cover-file">Upload MSc Project PDF to Projects/</div>
+          </div>
+
+          <h3>Aston Villa - Global Awareness &amp; Fan Engagement Plan (MSc. Project)</h3>
+          <p class="project-summary">
+            MSc Business Analytics project crafting a data-informed global awareness and digital fan engagement strategy for Aston Villa.
+          </p>
+          <div class="tags">
+            <span class="tag">Sports Strategy</span>
+            <span class="tag">Fan Engagement</span>
+            <span class="tag">Growth Marketing</span>
+            <span class="tag">Aston University</span>
+          </div>
+          <div class="project-actions">
+            <button class="view-project-btn" type="button">View Details</button>
           </div>
         </article>
 
@@ -1710,8 +2031,8 @@
     </div>
   </section>
 
-  <!-- ===== TESTIMONIALS SECTION ===== -->
-  <section class="content-section" id="testimonials">
+  <!-- ===== 4. TESTIMONIALS SECTION (WHITE) ===== -->
+  <section class="content-section theme-light" id="testimonials">
     <div class="container">
       <div class="section-header center">
         <span class="section-eyebrow">Testimonials</span>
@@ -1721,29 +2042,44 @@
       <div class="testimonial-box">
         <div class="quote-mark">&ldquo;</div>
 
-        <!-- EDIT: Replace with real quotes from managers, colleagues, or stakeholders -->
+        <!-- Testimonial 1: Mr. Kumar Abhishek -->
         <div class="testimonial-slide active">
           <p class="testimonial-text">
-            [Add a quote from a manager or teammate about how your dashboards, SQL reporting, or strategic recommendations helped drive measurable revenue or retention outcomes.]
+            Mr. Zaw Ye worked with me from 10 March 2023 to December 2024, showing tremendous interest and potential in marketing and analytics. He demonstrates a strong understanding of his field and is highly dependable, and his initiatives and analytical skills were invaluable to the organisation.
           </p>
           <div class="testimonial-author">
-            <div class="author-initials">JD</div>
+            <div class="author-initials">KA</div>
             <div>
-              <div class="author-name">[Manager / Colleague Name]</div>
-              <div class="author-role">[Job Title], [Company Name]</div>
+              <div class="author-name">Mr. Kumar Abhishek</div>
+              <div class="author-role">SVP, Head of Mobile Revenue | Marketing Group | ATOM Myanmar</div>
             </div>
           </div>
         </div>
 
+        <!-- Testimonial 2: Mr. Ye Yint Thu -->
         <div class="testimonial-slide">
           <p class="testimonial-text">
-            [Add a second quote—for example from a stakeholder who relied on your automated reports or project presentations.]
+            Mr. Zaw Ye is well-known for his ability to build strong relationships with stakeholders, his thorough understanding of the individual needs of different people, and his professional approach to developing initiatives and addressing issues.
           </p>
           <div class="testimonial-author">
-            <div class="author-initials">AM</div>
+            <div class="author-initials">YT</div>
             <div>
-              <div class="author-name">[Stakeholder Name]</div>
-              <div class="author-role">[Job Title], [Organization]</div>
+              <div class="author-name">Mr. Ye Yint Thu</div>
+              <div class="author-role">VP, Head of Digital Channel &amp; Distribution | Marketing Group | ATOM Myanmar</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3: Ms. Nwet Yune Myat -->
+        <div class="testimonial-slide">
+          <p class="testimonial-text">
+            Mr. Zaw Ye is deeply passionate and highly skilled in his field. Even though we worked together for only a few months, his analytical rigour and work ethic left a lasting impression.
+          </p>
+          <div class="testimonial-author">
+            <div class="author-initials">NM</div>
+            <div>
+              <div class="author-name">Ms. Nwet Yune Myat</div>
+              <div class="author-role">VP, Head of Business Development | Myanma Apex Bank</div>
             </div>
           </div>
         </div>
@@ -1753,6 +2089,7 @@
           <div class="t-dots" id="tDots">
             <button class="t-dot active" type="button" aria-label="Testimonial 1"></button>
             <button class="t-dot" type="button" aria-label="Testimonial 2"></button>
+            <button class="t-dot" type="button" aria-label="Testimonial 3"></button>
           </div>
           <button class="t-arrow" id="tNext" type="button" aria-label="Next testimonial">&rarr;</button>
         </div>
@@ -1760,8 +2097,8 @@
     </div>
   </section>
 
-  <!-- ===== EXPERIENCE & KEY HIGHLIGHTS SECTION (from CV) ===== -->
-  <section class="content-section alt-bg" id="experience">
+  <!-- ===== 5. EXPERIENCE & KEY ANALYTICAL PROJECT HIGHLIGHTS (BLACK) ===== -->
+  <section class="content-section theme-dark" id="experience">
     <div class="container">
       <div class="section-header">
         <span class="section-eyebrow">Professional Journey</span>
@@ -1851,7 +2188,7 @@
           </div>
         </article>
 
-        <!-- Role 4: Mytel Marketing & Planning Officer (Show More) -->
+        <!-- Role 4: Mytel Marketing & Planning Officer -->
         <article class="exp-card" data-extra="true" data-category="marketing">
           <div class="exp-header">
             <span class="exp-badge">Marketing &amp; Planning</span>
@@ -1872,7 +2209,7 @@
           </div>
         </article>
 
-        <!-- Role 5: SAIL Marketing (Show More) -->
+        <!-- Role 5: SAIL Marketing -->
         <article class="exp-card" data-extra="true" data-category="marketing">
           <div class="exp-header">
             <span class="exp-badge">Advertising</span>
@@ -1891,7 +2228,7 @@
           </div>
         </article>
 
-        <!-- Role 6: Success Property Consultant (Show More) -->
+        <!-- Role 6: Success Property Consultant -->
         <article class="exp-card" data-extra="true" data-category="marketing">
           <div class="exp-header">
             <span class="exp-badge">Digital Marketing</span>
@@ -1910,7 +2247,7 @@
           </div>
         </article>
 
-        <!-- Role 7: Primark UK (Show More) -->
+        <!-- Role 7: Primark UK -->
         <article class="exp-card" data-extra="true" data-category="other">
           <div class="exp-header">
             <span class="exp-badge">Other Work Experience</span>
@@ -1935,8 +2272,8 @@
         <button class="show-more-btn" type="button" data-toggle-group="experience">Show More &darr;</button>
       </div>
 
-      <!-- Key Analytical Project Highlights from CV -->
-      <h3 class="subsection-heading">Key Analytical Highlights</h3>
+      <!-- Key Analytical Project Highlights & Updated Stats Strip -->
+      <h3 class="subsection-heading" id="key-highlights">Key Analytical Project Highlights</h3>
       <div class="highlights-grid">
         <div class="highlight-card">
           <div class="highlight-metric">+14% YOY</div>
@@ -1965,30 +2302,30 @@
         </div>
       </div>
 
-      <!-- Stats Strip from CV -->
+      <!-- Updated Stats Strip -->
       <div class="stats-grid">
         <div class="stat-card">
           <div class="stat-number">9+</div>
           <div class="stat-label">Years Experience</div>
         </div>
         <div class="stat-card">
-          <div class="stat-number">+23%</div>
-          <div class="stat-label">High-ARPU Retention (2024)</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-number">$6.7M</div>
-          <div class="stat-label">2021 Gamification Revenue</div>
-        </div>
-        <div class="stat-card">
           <div class="stat-number">3</div>
+          <div class="stat-label">Different Industries</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">7+</div>
+          <div class="stat-label">Brands Worked For</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">2</div>
           <div class="stat-label">Innovation &amp; Employee Awards</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== SKILLS & EDUCATION SECTION (from CV) ===== -->
-  <section class="content-section" id="skills">
+  <!-- ===== 6. SKILLS, EDUCATION & AWARDS (WHITE) ===== -->
+  <section class="content-section theme-light" id="skills">
     <div class="container">
       <div class="section-header">
         <span class="section-eyebrow">Capabilities &amp; Credentials</span>
@@ -1996,7 +2333,7 @@
           Technical stack.<br />
           <span class="muted">Academic foundation.</span>
         </h2>
-        <p class="section-lead">Tools, analytics methods, qualifications, and recognitions from my CV.</p>
+        <p class="section-lead">Tools, analytics methods, qualifications, and award certificates from my CV.</p>
       </div>
 
       <div class="skills-grid">
@@ -2080,15 +2417,64 @@
       </div>
 
       <h3 class="subsection-heading">Awards &amp; Recognition</h3>
-      <div class="awards-row">
-        <span class="award-pill">&#9733; Most Innovative Team Member Award &mdash; 2023 (Myanma Apex Bank)</span>
-        <span class="award-pill">&#9733; Excellent Employee of the Year &mdash; 2020 (Viettel Global, Mytel)</span>
-        <span class="award-pill">&#9733; Monthly Employee Award &mdash; Feb 2019 (Viettel Global, Mytel)</span>
+      <div class="awards-grid">
+
+        <!-- Award 1: Most Innovative Team Member Award -->
+        <div class="award-card" onclick="openLightbox(this)">
+          <div class="award-img-wrap">
+            <img
+              src="images/MAB%20award.jpg"
+              alt="Most Innovative Team Member Award 2023 (Myanma Apex Bank)"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="img-fallback"><code>images/MAB award.jpg</code></div>
+          </div>
+          <div class="award-body">
+            <span class="award-year">2023</span>
+            <h4>Most Innovative Team Member Award</h4>
+            <p class="award-sub">Myanma Apex Bank</p>
+          </div>
+        </div>
+
+        <!-- Award 2: Excellent Employee of the Year -->
+        <div class="award-card" onclick="openLightbox(this)">
+          <div class="award-img-wrap">
+            <img
+              src="images/Mytel%201.jpg"
+              alt="Excellent Employee of the Year 2020 (Viettel Global, Mytel)"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="img-fallback"><code>images/Mytel 1.jpg</code></div>
+          </div>
+          <div class="award-body">
+            <span class="award-year">2020</span>
+            <h4>Excellent Employee of the Year</h4>
+            <p class="award-sub">Viettel Global, Mytel</p>
+          </div>
+        </div>
+
+        <!-- Award 3: Monthly Employee Award -->
+        <div class="award-card" onclick="openLightbox(this)">
+          <div class="award-img-wrap">
+            <img
+              src="images/Feb%20Award.jpg"
+              alt="Monthly Employee Award Feb 2019 (Viettel Global, Mytel)"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="img-fallback"><code>images/Feb Award.jpg</code></div>
+          </div>
+          <div class="award-body">
+            <span class="award-year">Feb 2019</span>
+            <h4>Monthly Employee Award</h4>
+            <p class="award-sub">Viettel Global, Mytel</p>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <!-- ===== SCROLLING MARQUEE STRIP ===== -->
+  <!-- ===== 7. SCROLLING MARQUEE STRIP (BLACK) ===== -->
   <section class="marquee-section" aria-label="Analytics tools and platforms">
     <div class="marquee-intro">
       <h3>Tools &amp; Platforms I work with.</h3>
@@ -2134,26 +2520,26 @@
     </div>
   </section>
 
-  <!-- ===== GALLERY SECTION ===== -->
-  <section class="content-section alt-bg" id="gallery">
+  <!-- ===== 8. MOMENTS THAT MATTER / GALLERY (WHITE) ===== -->
+  <section class="content-section theme-light" id="gallery">
     <div class="container">
       <div class="section-header">
         <span class="section-eyebrow">Visual Journey</span>
         <h2 class="section-title">Moments that matter.</h2>
-        <p class="section-lead">Presentations, dashboards, and certificates. Click any photo card to view full screen.</p>
+        <p class="section-lead">Work presentations, special moments, and academic milestones. Click any photo to view full screen.</p>
       </div>
 
       <div class="filter-bar" data-filter-group="gallery">
         <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="presentations">Presentations</button>
-        <button class="filter-btn" data-filter="dashboards">Dashboards</button>
-        <button class="filter-btn" data-filter="certificates">Certificates</button>
+        <button class="filter-btn" data-filter="work-presentations">Work Presentations</button>
+        <button class="filter-btn" data-filter="special-moments">Special Moments</button>
+        <button class="filter-btn" data-filter="academic-milestones">Academic Milestones</button>
       </div>
 
       <div class="gallery-grid" id="galleryGrid">
 
-        <!-- Presentation 1: Data Monetisation Project -->
-        <div class="gallery-card" data-category="presentations" onclick="openLightbox(this)">
+        <!-- Work Presentations 1 -->
+        <div class="gallery-card" data-category="work-presentations" onclick="openLightbox(this)">
           <div class="gallery-img-wrap">
             <img
               src="images/data%20mone.jpg"
@@ -2164,7 +2550,7 @@
           </div>
           <div class="gallery-body">
             <div class="gallery-meta">
-              <span class="gallery-cat">Presentations</span>
+              <span class="gallery-cat">Work Presentations</span>
               <span>2024</span>
             </div>
             <h3>Data Monetisation Project</h3>
@@ -2172,8 +2558,8 @@
           </div>
         </div>
 
-        <!-- Presentation 2: Gamification and In-app campaigns -->
-        <div class="gallery-card" data-category="presentations" onclick="openLightbox(this)">
+        <!-- Work Presentations 2 -->
+        <div class="gallery-card" data-category="work-presentations" onclick="openLightbox(this)">
           <div class="gallery-img-wrap">
             <img
               src="images/Growth%20Marketing%20Campaigns.jpg"
@@ -2184,7 +2570,7 @@
           </div>
           <div class="gallery-body">
             <div class="gallery-meta">
-              <span class="gallery-cat">Presentations</span>
+              <span class="gallery-cat">Work Presentations</span>
               <span>2024</span>
             </div>
             <h3>Gamification and In-app campaigns</h3>
@@ -2192,12 +2578,12 @@
           </div>
         </div>
 
-        <!-- Presentation 3: FMC Product Training -->
-        <div class="gallery-card" data-category="presentations" onclick="openLightbox(this)">
+        <!-- Work Presentations 3 -->
+        <div class="gallery-card" data-category="work-presentations" onclick="openLightbox(this)">
           <div class="gallery-img-wrap">
             <img
               src="images/Stake%20holder%20Mytel.jpg"
-              alt="FMC Product Training (Viettel Global, Mytel 2021)"
+              alt="Telecom Product Development Training for Government Telecom Officers (Viettel Global, Mytel 2021)"
               style="object-position: center 30%;"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
             />
@@ -2205,20 +2591,102 @@
           </div>
           <div class="gallery-body">
             <div class="gallery-meta">
-              <span class="gallery-cat">Presentations</span>
+              <span class="gallery-cat">Work Presentations</span>
               <span>2021</span>
             </div>
-            <h3>FMC Product Training</h3>
+            <h3>Telecom Product Development Training for Government Telecom Officers</h3>
             <p class="gallery-sub">Viettel Global, Mytel</p>
           </div>
         </div>
 
-        <!-- Presentation 4: Research Paper Project -->
-        <div class="gallery-card" data-category="presentations" onclick="openLightbox(this)">
+        <!-- Work Presentations 4 -->
+        <div class="gallery-card" data-category="work-presentations" onclick="openLightbox(this)">
+          <div class="gallery-img-wrap">
+            <img
+              src="images/Mytel%20Gov%20Stakeholder.jpg"
+              alt="Telecom Product Development Training for Government Telecom Officers (Viettel Global, Mytel 2021)"
+              style="object-position: center 30%;"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="img-fallback"><code>images/Mytel Gov Stakeholder.jpg</code></div>
+          </div>
+          <div class="gallery-body">
+            <div class="gallery-meta">
+              <span class="gallery-cat">Work Presentations</span>
+              <span>2021</span>
+            </div>
+            <h3>Telecom Product Development Training for Government Telecom Officers</h3>
+            <p class="gallery-sub">Viettel Global, Mytel</p>
+          </div>
+        </div>
+
+        <!-- Special Moments 1 -->
+        <div class="gallery-card" data-category="special-moments" onclick="openLightbox(this)">
+          <div class="gallery-img-wrap">
+            <img
+              src="images/Toh%20Toh%20Topia%20Gamification%20Campaign%20Launching.jpg"
+              alt="Toh Toh Topia Gamification Launching Event (ATOM Myanmar 2024)"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="img-fallback"><code>images/Toh Toh Topia Gamification Campaign Launching.jpg</code></div>
+          </div>
+          <div class="gallery-body">
+            <div class="gallery-meta">
+              <span class="gallery-cat">Special Moments</span>
+              <span>2024</span>
+            </div>
+            <h3>Toh Toh Topia Gamification Launching Event</h3>
+            <p class="gallery-sub">ATOM Myanmar</p>
+          </div>
+        </div>
+
+        <!-- Special Moments 2 -->
+        <div class="gallery-card" data-category="special-moments" onclick="openLightbox(this)">
+          <div class="gallery-img-wrap">
+            <img
+              src="images/MAB%20Leadership%20Brainstorming%20Session.jpg"
+              alt="Award-Winning Strategy Workshop (MAB Bank 2023)"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="img-fallback"><code>images/MAB Leadership Brainstorming Session.jpg</code></div>
+          </div>
+          <div class="gallery-body">
+            <div class="gallery-meta">
+              <span class="gallery-cat">Special Moments</span>
+              <span>2023</span>
+            </div>
+            <h3>Award-Winning Strategy Workshop</h3>
+            <p class="gallery-sub">MAB Bank</p>
+          </div>
+        </div>
+
+        <!-- Special Moments 3 -->
+        <div class="gallery-card" data-category="special-moments" onclick="openLightbox(this)">
+          <div class="gallery-img-wrap">
+            <img
+              src="images/Mytel%20KOL%20Marketing.jpg"
+              alt="Mytel FTTH KOL Marketing with the most famous Actor in Myanmar (Viettel Global, Mytel 2021)"
+              style="object-position: center 25%;"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="img-fallback"><code>images/Mytel KOL Marketing.jpg</code></div>
+          </div>
+          <div class="gallery-body">
+            <div class="gallery-meta">
+              <span class="gallery-cat">Special Moments</span>
+              <span>2021</span>
+            </div>
+            <h3>Mytel FTTH KOL Marketing with the most famous Actor in Myanmar</h3>
+            <p class="gallery-sub">Viettel Global, Mytel</p>
+          </div>
+        </div>
+
+        <!-- Academic Milestones 1 -->
+        <div class="gallery-card" data-category="academic-milestones" onclick="openLightbox(this)">
           <div class="gallery-img-wrap">
             <img
               src="images/Uni%20Research%20Paper%20Project.jpg"
-              alt="Research Paper Project (Aston University 2025)"
+              alt="Presentation for MSc. Business Analytics Research Project & Paper (Aston University, 2025)"
               style="object-position: center 55%;"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
             />
@@ -2226,82 +2694,62 @@
           </div>
           <div class="gallery-body">
             <div class="gallery-meta">
-              <span class="gallery-cat">Presentations</span>
+              <span class="gallery-cat">Academic Milestones</span>
               <span>2025</span>
             </div>
-            <h3>Research Paper Project</h3>
+            <h3>Presentation for MSc. Business Analytics Research Project &amp; Paper</h3>
             <p class="gallery-sub">Aston University</p>
           </div>
         </div>
 
-        <!-- Dashboard Placeholder -->
-        <div class="gallery-card" data-extra="true" data-category="dashboards" onclick="openLightbox(this)">
+        <!-- Academic Milestones 2 -->
+        <div class="gallery-card" data-category="academic-milestones" onclick="openLightbox(this)">
           <div class="gallery-img-wrap">
             <img
-              src="images/churn-dashboard.png"
-              alt="Power BI Dashboard Sample Preview"
+              src="images/B612_20260719_205949_238.jpg"
+              alt="MSc. Business Analytics Graduation Day (Aston University, 2026)"
+              style="object-position: center 25%;"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
             />
-            <div class="img-fallback"><code>images/churn-dashboard.png</code></div>
+            <div class="img-fallback"><code>images/B612_20260719_205949_238.jpg</code></div>
           </div>
           <div class="gallery-body">
             <div class="gallery-meta">
-              <span class="gallery-cat">Dashboards</span>
-              <span>PDF Available</span>
+              <span class="gallery-cat">Academic Milestones</span>
+              <span>2026</span>
             </div>
-            <h3>Power BI Dashboard Sample</h3>
-            <p class="gallery-sub">Interactive BI &amp; Executive KPIs</p>
-            <a
-              href="Projects/Power%20BI%20Dashboard%20Sample.pdf"
-              target="_blank"
-              rel="noopener"
-              class="gallery-pdf-link"
-              onclick="event.stopPropagation();"
-            >
-              Open Dashboard PDF
-            </a>
+            <h3>MSc. Business Analytics Graduation Day</h3>
+            <p class="gallery-sub">Aston University</p>
           </div>
         </div>
 
-        <!-- Certificate Placeholder -->
-        <div class="gallery-card" data-extra="true" data-category="certificates" onclick="openLightbox(this)">
+        <!-- Academic Milestones 3 -->
+        <div class="gallery-card" data-category="academic-milestones" onclick="openLightbox(this)">
           <div class="gallery-img-wrap">
             <img
-              src="images/certificate-preview.png"
-              alt="Data Analytics Certificate"
+              src="images/D_2047_MUST_20231014.jpg"
+              alt="MBA Graduation Day (Malaysia University of Science & Technology, 2023)"
+              style="object-position: center 25%;"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
             />
-            <div class="img-fallback"><code>images/certificate-preview.png</code></div>
+            <div class="img-fallback"><code>images/D_2047_MUST_20231014.jpg</code></div>
           </div>
           <div class="gallery-body">
             <div class="gallery-meta">
-              <span class="gallery-cat">Certificates</span>
-              <span>[Year]</span>
+              <span class="gallery-cat">Academic Milestones</span>
+              <span>2023</span>
             </div>
-            <h3>[Certification / Degree Preview]</h3>
-            <p class="gallery-sub">Aston University / IOA / Other</p>
-            <a
-              href="files/certificate.pdf"
-              target="_blank"
-              rel="noopener"
-              class="gallery-pdf-link"
-              onclick="event.stopPropagation();"
-            >
-              Open Certificate PDF
-            </a>
+            <h3>MBA Graduation Day</h3>
+            <p class="gallery-sub">Malaysia University of Science &amp; Technology</p>
           </div>
         </div>
 
-      </div>
-
-      <div class="show-more-wrap">
-        <button class="show-more-btn" type="button" data-toggle-group="gallery">Show More &darr;</button>
       </div>
     </div>
   </section>
 
-  <!-- ===== CONTACT SECTION (Email & Phone from CV) ===== -->
-  <section class="content-section" id="contact">
+  <!-- ===== 9. CONTACT SECTION (BLACK) ===== -->
+  <section class="content-section theme-dark" id="contact">
     <div class="container">
       <div class="section-header center">
         <span class="section-eyebrow">Contact</span>
@@ -2309,7 +2757,7 @@
           Let's create something<br />
           <span class="muted">extraordinary.</span>
         </h2>
-        <p class="section-lead">Based in Birmingham, UK (willing to relocate). Open to Data Analyst, Business Strategist, and BI roles.</p>
+        <p class="section-lead">Based in Birmingham, UK (willing to relocate). Open to Business Architect, Data Analyst, and Growth Marketing roles.</p>
       </div>
 
       <div class="contact-cards">
@@ -2323,21 +2771,15 @@
           <div class="contact-value">+44 7557 080375</div>
         </a>
 
-        <!-- EDIT: Replace with your real LinkedIn URL -->
-        <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener" class="contact-card">
+        <a href="https://www.linkedin.com/in/zaw-ye-7ba013112/" target="_blank" rel="noopener" class="contact-card">
           <div class="contact-label">LinkedIn</div>
-          <div class="contact-value">in/your-profile</div>
-        </a>
-
-        <a href="https://github.com/zawyechris-007" target="_blank" rel="noopener" class="contact-card">
-          <div class="contact-label">GitHub</div>
-          <div class="contact-value">zawyechris-007</div>
+          <div class="contact-value">in/zaw-ye-7ba013112</div>
         </a>
       </div>
     </div>
   </section>
 
-  <!-- ===== FOOTER ===== -->
+  <!-- ===== 10. FOOTER (WHITE) ===== -->
   <footer>
     <div class="footer-links">
       <a href="#about">About</a>
@@ -2347,8 +2789,7 @@
       <a href="#skills">Skills</a>
       <a href="#gallery">Gallery</a>
       <a href="#contact">Contact</a>
-      <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/zawyechris-007" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/zaw-ye-7ba013112/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
     <p class="footer-copy">&copy; 2026 Zaw Ye. All rights reserved.</p>
     <p class="footer-note">Crafted with precision. Inspired by clarity.</p>
@@ -2357,7 +2798,7 @@
   <!-- Floating Back-to-Top Button -->
   <button class="back-to-top" id="backToTop" type="button" aria-label="Scroll back to top">&uarr;</button>
 
-  <!-- Project Case Study Modal -->
+  <!-- Project Details Modal -->
   <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-panel">
       <button class="modal-close" type="button" onclick="closeModal('projectModal')" aria-label="Close project details">&times;</button>
@@ -2365,18 +2806,17 @@
         <span class="project-cat-badge" id="modalBadge"></span>
         <span class="project-date" id="modalDate"></span>
       </div>
-      <h2 id="modalTitle" style="font-size: 1.7rem; color: var(--headline); margin-bottom: 14px;"></h2>
-      <img id="modalImg" class="modal-img" src="" alt="" />
+      <h2 id="modalTitle" style="font-size: 1.65rem; color: #f8fafc; margin-bottom: 18px;"></h2>
       <div class="modal-block">
         <h4>Context</h4>
         <p id="modalProblem"></p>
       </div>
       <div class="modal-block">
-        <h4>Work Sample Overview</h4>
+        <h4>Approach</h4>
         <p id="modalApproach"></p>
       </div>
       <div class="modal-block">
-        <h4>Value</h4>
+        <h4>Impact / Outcome</h4>
         <p id="modalOutcome"></p>
       </div>
       <div class="tags" id="modalTags" style="margin: 18px 0 22px;"></div>
@@ -2384,7 +2824,7 @@
     </div>
   </div>
 
-  <!-- Gallery Lightbox Modal -->
+  <!-- Gallery & Certificate Lightbox Modal -->
   <div class="modal-overlay" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded image preview">
     <button class="modal-close" type="button" onclick="closeModal('lightbox')" aria-label="Close image preview">&times;</button>
     <div class="lightbox-inner">
@@ -2403,7 +2843,7 @@
     });
 
     // Active nav link highlight on scroll (with bottom-of-page fallback for Contact)
-    const sectionIds = ["about", "projects", "experience", "skills", "gallery", "contact"];
+    const sectionIds = ["about", "projects", "testimonials", "experience", "skills", "gallery", "contact"];
     const navAnchors = Array.from(navLinks.querySelectorAll("a"));
     function updateActiveNav() {
       const scrollPos = window.scrollY + 140;
@@ -2482,7 +2922,7 @@
 
     Object.keys(groupConfig).forEach(renderGroup);
 
-    // Project Case Study Modal
+    // Project Details Modal
     const projectModal = document.getElementById("projectModal");
     document.querySelectorAll(".view-project-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -2494,34 +2934,22 @@
         document.getElementById("modalApproach").textContent = card.dataset.approach || "";
         document.getElementById("modalOutcome").textContent = card.dataset.outcome || "";
 
-        const img = card.querySelector("img");
-        const modalImg = document.getElementById("modalImg");
-        if (img && img.style.display !== "none" && img.complete && img.naturalWidth > 0) {
-          modalImg.src = img.src;
-          modalImg.alt = img.alt;
-          modalImg.style.display = "block";
-        } else {
-          modalImg.style.display = "none";
-        }
-
-        const tagsWrap = document.getElementById("modalTags");
-        tagsWrap.innerHTML = card.querySelector(".tags").innerHTML;
+        document.getElementById("modalTags").innerHTML = card.querySelector(".tags").innerHTML;
 
         const actions = document.getElementById("modalActions");
         actions.innerHTML = "";
         if (card.dataset.pdf) {
           actions.innerHTML += `<a href="${card.dataset.pdf}" target="_blank" rel="noopener" class="btn btn-primary" style="padding:10px 20px;font-size:0.85rem;">Open PDF Report</a>`;
           actions.innerHTML += `<a href="${card.dataset.pdf}" download class="btn btn-accent-outline" style="padding:10px 20px;font-size:0.85rem;">Download PDF</a>`;
-        }
-        if (card.dataset.github) {
-          actions.innerHTML += `<a href="${card.dataset.github}" target="_blank" rel="noopener" class="btn btn-ghost" style="padding:10px 20px;font-size:0.85rem;">View Folder on GitHub</a>`;
+        } else {
+          actions.innerHTML += `<span class="pending-note">PDF report upload pending</span>`;
         }
 
         projectModal.classList.add("open");
       });
     });
 
-    // Gallery Lightbox
+    // Gallery & Award Certificate Lightbox
     const lightbox = document.getElementById("lightbox");
     const lightboxImg = document.getElementById("lightboxImg");
     const lightboxCaption = document.getElementById("lightboxCaption");
@@ -2532,13 +2960,23 @@
       lightboxImg.src = img.src;
       lightboxImg.alt = img.alt;
 
-      const title = card.querySelector("h3")?.textContent.trim() || "";
-      const sub = card.querySelector(".gallery-sub")?.textContent.trim() || "";
-      const metaSpans = card.querySelectorAll(".gallery-meta span");
-      const year = metaSpans.length > 1 ? metaSpans[1].textContent.trim() : "";
-      const details = [sub, year].filter(Boolean).join(" ");
-      lightboxCaption.textContent = details ? `${title} (${details})` : title;
+      let title = "";
+      let details = "";
 
+      if (card.classList.contains("award-card")) {
+        title = card.querySelector("h4")?.textContent.trim() || "";
+        const sub = card.querySelector(".award-sub")?.textContent.trim() || "";
+        const year = card.querySelector(".award-year")?.textContent.trim() || "";
+        details = [sub, year].filter(Boolean).join(" · ");
+      } else {
+        title = card.querySelector("h3")?.textContent.trim() || "";
+        const sub = card.querySelector(".gallery-sub")?.textContent.trim() || "";
+        const metaSpans = card.querySelectorAll(".gallery-meta span");
+        const year = metaSpans.length > 1 ? metaSpans[1].textContent.trim() : "";
+        details = [sub, year].filter(Boolean).join(" · ");
+      }
+
+      lightboxCaption.textContent = details ? `${title} (${details})` : title;
       lightbox.classList.add("open");
     }
 
