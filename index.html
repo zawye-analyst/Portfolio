@@ -686,12 +686,6 @@
       text-transform: uppercase;
     }
 
-    .pdf-chip.pending {
-      background: rgba(56, 189, 248, 0.14);
-      border-color: rgba(56, 189, 248, 0.4);
-      color: #bae6fd;
-    }
-
     .pdf-open-icon {
       color: #38bdf8;
       font-size: 0.82rem;
@@ -1678,15 +1672,14 @@
         </div>
 
         <div class="profile-frame">
-          <!-- EDIT: Ensure your headshot inside images/ is named profile-photo.jpg (or update src below) -->
           <img
-            src="images/profile-photo.jpg"
+            src="images/Profile%20Pic.jpg"
             alt="Zaw Ye profile portrait"
             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
           />
           <div class="img-fallback">
             <span>Upload your headshot to</span>
-            <code>images/profile-photo.jpg</code>
+            <code>images/Profile Pic.jpg</code>
           </div>
         </div>
       </div>
@@ -1715,29 +1708,34 @@
       <!-- Projects Grid -->
       <div class="projects-grid" id="projectsGrid">
 
-        <!-- Work Sample 1: Gamification Project -->
-        <!-- EDIT: Once uploaded to Projects/, paste the PDF path into data-pdf="" and add an Open PDF link -->
+        <!-- Work Sample 1: Gamification Project (Linked PDF) -->
         <article
           class="project-card"
           data-category="work-sample"
           data-problem="Needed a rigorous commercial business case before scaling gamification campaigns to drive higher mobile app engagement and revenue."
           data-approach="Developed the business case using scenario analysis and revenue modelling to evaluate reward mechanics and projected campaign uplift."
-          data-outcome="Drove $5.6M in incremental campaign revenue at ATOM compared to the previous campaign."
-          data-pdf=""
+          data-outcome="Drove $5.6M in incremental campaign revenue at ATOM compared to the previous campaign. Open the PDF to review the full scenario planning and analysis."
+          data-pdf="Projects/Gamification%20Scenario%20Planning%20%26%20Analysis%20(Work%20Sample).pdf"
         >
           <div class="project-top">
             <span class="project-cat-badge">Work Sample</span>
             <span class="project-date">ATOM &middot; 2024</span>
           </div>
 
-          <div class="pdf-cover">
+          <a
+            href="Projects/Gamification%20Scenario%20Planning%20%26%20Analysis%20(Work%20Sample).pdf"
+            target="_blank"
+            rel="noopener"
+            class="pdf-cover"
+            aria-label="Open Gamification Scenario Planning &amp; Analysis (Work Sample) PDF"
+          >
             <div class="pdf-cover-top">
-              <span class="pdf-chip pending">Work Sample</span>
-              <span class="pdf-open-icon">Details &#8599;</span>
+              <span class="pdf-chip">PDF Report</span>
+              <span class="pdf-open-icon">Open &#8599;</span>
             </div>
             <div class="pdf-cover-stat">$5.6M Incremental Revenue</div>
-            <div class="pdf-cover-file">Gamification Project &middot; Upload PDF to Projects/</div>
-          </div>
+            <div class="pdf-cover-file">Gamification Scenario Planning &amp; Analysis (Work Sample).pdf</div>
+          </a>
 
           <h3>Gamification Project</h3>
           <p class="project-summary">
@@ -1751,32 +1749,45 @@
           </div>
           <div class="project-actions">
             <button class="view-project-btn" type="button">View Details</button>
+            <a
+              href="Projects/Gamification%20Scenario%20Planning%20%26%20Analysis%20(Work%20Sample).pdf"
+              target="_blank"
+              rel="noopener"
+              class="link-btn"
+            >
+              Open PDF
+            </a>
           </div>
         </article>
 
-        <!-- Work Sample 2: Data Monetisation Project -->
-        <!-- EDIT: Once uploaded to Projects/, paste the PDF path into data-pdf="" and add an Open PDF link -->
+        <!-- Work Sample 2: Data Monetisation Project (Linked PDF) -->
         <article
           class="project-card"
           data-category="work-sample"
           data-problem="Standardised data packs left incremental revenue untapped across diverse subscriber usage patterns."
           data-approach="Analysed data grids and data user profiles to identify high-value segments and design personalised product offers."
-          data-outcome="Achieved +14% YOY data revenue growth at ATOM in 2024."
-          data-pdf=""
+          data-outcome="Achieved +14% YOY data revenue growth at ATOM in 2024. Open the PDF to review the full data monetisation analysis."
+          data-pdf="Projects/Analysis%20for%20Data%20Monetisation%20campaign%20(Work%20Sample).pdf"
         >
           <div class="project-top">
             <span class="project-cat-badge">Work Sample</span>
             <span class="project-date">ATOM &middot; 2024</span>
           </div>
 
-          <div class="pdf-cover">
+          <a
+            href="Projects/Analysis%20for%20Data%20Monetisation%20campaign%20(Work%20Sample).pdf"
+            target="_blank"
+            rel="noopener"
+            class="pdf-cover"
+            aria-label="Open Analysis for Data Monetisation campaign (Work Sample) PDF"
+          >
             <div class="pdf-cover-top">
-              <span class="pdf-chip pending">Work Sample</span>
-              <span class="pdf-open-icon">Details &#8599;</span>
+              <span class="pdf-chip">PDF Report</span>
+              <span class="pdf-open-icon">Open &#8599;</span>
             </div>
             <div class="pdf-cover-stat">+14% YOY Data Revenue</div>
-            <div class="pdf-cover-file">Data Monetisation Project &middot; Upload PDF to Projects/</div>
-          </div>
+            <div class="pdf-cover-file">Analysis for Data Monetisation campaign (Work Sample).pdf</div>
+          </a>
 
           <h3>Data Monetisation Project</h3>
           <p class="project-summary">
@@ -1790,6 +1801,14 @@
           </div>
           <div class="project-actions">
             <button class="view-project-btn" type="button">View Details</button>
+            <a
+              href="Projects/Analysis%20for%20Data%20Monetisation%20campaign%20(Work%20Sample).pdf"
+              target="_blank"
+              rel="noopener"
+              class="link-btn"
+            >
+              Open PDF
+            </a>
           </div>
         </article>
 
@@ -1949,29 +1968,34 @@
           </div>
         </article>
 
-        <!-- Other Projects 1: Data Mining & ML Coding -->
-        <!-- EDIT: Once uploaded to Projects/, paste the file/PDF path into data-pdf="" -->
+        <!-- Other Projects 1: Data Mining & ML Coding (Linked PDF) -->
         <article
           class="project-card"
           data-category="other-projects"
           data-problem="Extracting predictive signals from complex structured and unstructured datasets requires disciplined coding, feature engineering, and model evaluation."
           data-approach="Data mining and machine learning coding work applying Python, statistical modelling, and visualisation techniques (Distinction achieved in Data Mining & Visualisation and Programming in Data Analytics at Aston University)."
-          data-outcome="Demonstrates end-to-end coding workflow from exploratory analysis through predictive modelling and visualisation."
-          data-pdf=""
+          data-outcome="Demonstrates end-to-end coding workflow from exploratory analysis through predictive modelling and visualisation. Open the PDF to view the full work sample."
+          data-pdf="Projects/Data%20Mining%20%26%20ML%20coding.pdf"
         >
           <div class="project-top">
             <span class="project-cat-badge">Other Projects</span>
             <span class="project-date">Python &amp; ML</span>
           </div>
 
-          <div class="pdf-cover">
+          <a
+            href="Projects/Data%20Mining%20%26%20ML%20coding.pdf"
+            target="_blank"
+            rel="noopener"
+            class="pdf-cover"
+            aria-label="Open Data Mining &amp; ML coding PDF"
+          >
             <div class="pdf-cover-top">
-              <span class="pdf-chip pending">Other Project</span>
-              <span class="pdf-open-icon">Details &#8599;</span>
+              <span class="pdf-chip">PDF Report</span>
+              <span class="pdf-open-icon">Open &#8599;</span>
             </div>
             <div class="pdf-cover-stat">Data Mining &amp; ML Coding</div>
-            <div class="pdf-cover-file">Upload PDF / Notebook Report to Projects/</div>
-          </div>
+            <div class="pdf-cover-file">Data Mining &amp; ML coding.pdf</div>
+          </a>
 
           <h3>Data Mining &amp; ML Coding</h3>
           <p class="project-summary">
@@ -1985,32 +2009,45 @@
           </div>
           <div class="project-actions">
             <button class="view-project-btn" type="button">View Details</button>
+            <a
+              href="Projects/Data%20Mining%20%26%20ML%20coding.pdf"
+              target="_blank"
+              rel="noopener"
+              class="link-btn"
+            >
+              Open PDF
+            </a>
           </div>
         </article>
 
-        <!-- Other Projects 2: Aston Villa - Global Awareness & Fan Engagement Plan (MSc. Project) -->
-        <!-- EDIT: Once uploaded to Projects/, paste the PDF path into data-pdf="" -->
+        <!-- Other Projects 2: Aston Villa - Global Awareness & Fan Engagement Plan (MSc. Project) (Linked PDF) -->
         <article
           class="project-card"
           data-category="other-projects"
           data-problem="Growing a global football club's international reach requires targeted fan engagement strategies grounded in audience insights and commercial planning."
           data-approach="Strategic MSc Business Analytics project developing a global awareness and fan engagement plan for Aston Villa at Aston University."
-          data-outcome="Structured commercial and digital engagement recommendations tailored to expand international awareness and fan interaction."
-          data-pdf=""
+          data-outcome="Structured commercial and digital engagement recommendations tailored to expand international awareness and fan interaction. Open the PDF to inspect the full report."
+          data-pdf="Projects/Aston%20Villa%20-%20Global%20Awareness%20%26%20Fan%20Engagement%20Plan%20(MSc.%20Project).pdf"
         >
           <div class="project-top">
             <span class="project-cat-badge">Other Projects</span>
             <span class="project-date">MSc Project</span>
           </div>
 
-          <div class="pdf-cover">
+          <a
+            href="Projects/Aston%20Villa%20-%20Global%20Awareness%20%26%20Fan%20Engagement%20Plan%20(MSc.%20Project).pdf"
+            target="_blank"
+            rel="noopener"
+            class="pdf-cover"
+            aria-label="Open Aston Villa - Global Awareness &amp; Fan Engagement Plan (MSc. Project) PDF"
+          >
             <div class="pdf-cover-top">
-              <span class="pdf-chip pending">MSc Project</span>
-              <span class="pdf-open-icon">Details &#8599;</span>
+              <span class="pdf-chip">PDF Report</span>
+              <span class="pdf-open-icon">Open &#8599;</span>
             </div>
             <div class="pdf-cover-stat">Aston Villa Fan Engagement</div>
-            <div class="pdf-cover-file">Upload MSc Project PDF to Projects/</div>
-          </div>
+            <div class="pdf-cover-file">Aston Villa - Global Awareness &amp; Fan Engagement Plan (MSc. Project).pdf</div>
+          </a>
 
           <h3>Aston Villa - Global Awareness &amp; Fan Engagement Plan (MSc. Project)</h3>
           <p class="project-summary">
@@ -2024,6 +2061,14 @@
           </div>
           <div class="project-actions">
             <button class="view-project-btn" type="button">View Details</button>
+            <a
+              href="Projects/Aston%20Villa%20-%20Global%20Awareness%20%26%20Fan%20Engagement%20Plan%20(MSc.%20Project).pdf"
+              target="_blank"
+              rel="noopener"
+              class="link-btn"
+            >
+              Open PDF
+            </a>
           </div>
         </article>
 
@@ -2644,11 +2689,11 @@
         <div class="gallery-card" data-category="special-moments" onclick="openLightbox(this)">
           <div class="gallery-img-wrap">
             <img
-              src="images/MAB%20Leadership%20Brainstorming%20Session.jpg"
+              src="images/MAB%20Leadership%20Brain%20Storming%20Session.jpg"
               alt="Award-Winning Strategy Workshop (MAB Bank 2023)"
               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
             />
-            <div class="img-fallback"><code>images/MAB Leadership Brainstorming Session.jpg</code></div>
+            <div class="img-fallback"><code>images/MAB Leadership Brain Storming Session.jpg</code></div>
           </div>
           <div class="gallery-body">
             <div class="gallery-meta">
